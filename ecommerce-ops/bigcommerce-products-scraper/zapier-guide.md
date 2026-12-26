@@ -1,4 +1,4 @@
-# Zapier Integration Guide: BigCommerce Products Scraper
+# Scrape BigCommerce store products and prices with Zapier
 
 Run **BigCommerce Products Scraper** (`trovevault/bigcommerce-products-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

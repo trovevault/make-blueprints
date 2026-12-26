@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Airline Reliability & Complaint Benchmark",
+  "name": "Compare US airlines by delays, cancellations, and complaints with Apify",
   "flow": [
     {
       "id": 1,

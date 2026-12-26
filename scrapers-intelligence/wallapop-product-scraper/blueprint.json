@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Wallapop Product Scraper",
+  "name": "Scrape Wallapop listings and prices with Apify",
   "flow": [
     {
       "id": 1,

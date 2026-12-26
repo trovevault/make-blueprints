@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Club World Cup Results & Tables
+# Get Club World Cup results and tables with Zapier
 
 Run **Club World Cup Results & Tables** (`trovevault/club-world-cup-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

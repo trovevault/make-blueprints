@@ -1,4 +1,4 @@
-# Zapier Integration Guide: KKAMI Product Scraper
+# Scrape KKAMI product data and prices with Zapier
 
 Run **KKAMI Product Scraper** (`trovevault/kkami-products-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

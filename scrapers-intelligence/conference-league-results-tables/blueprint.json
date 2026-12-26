@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Conference League Results & Tables",
+  "name": "Get UEFA Conference League results and tables with Apify",
   "flow": [
     {
       "id": 1,

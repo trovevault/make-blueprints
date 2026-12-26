@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — AutoScout24 Scraper",
+  "name": "Scrape AutoScout24 car listings and prices with Apify",
   "flow": [
     {
       "id": 1,

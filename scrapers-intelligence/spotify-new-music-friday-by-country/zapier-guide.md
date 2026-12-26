@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Spotify New Music Friday by Country
+# Get Spotify New Music Friday tracks by country with Zapier
 
 Run **Spotify New Music Friday by Country** (`trovevault/spotify-new-music-friday-by-country`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

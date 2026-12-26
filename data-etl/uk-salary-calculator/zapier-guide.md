@@ -1,4 +1,4 @@
-# Zapier Integration Guide: UK Salary Calculator - PAYE Net Pay by Region
+# Calculate UK take-home pay by region with Zapier
 
 Run **UK Salary Calculator - PAYE Net Pay by Region** (`trovevault/uk-salary-calculator`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

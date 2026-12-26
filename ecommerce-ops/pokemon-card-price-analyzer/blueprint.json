@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Pokémon Card Price Analyzer",
+  "name": "Check Pokémon card prices with Apify",
   "flow": [
     {
       "id": 1,

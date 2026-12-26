@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Mobile Apps Reviews, Downloads and Data
+# Scrape mobile app reviews, ratings, and installs with Zapier
 
 Run **Mobile Apps Reviews, Downloads and Data** (`trovevault/mobile-apps-reviews-downloads-data-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

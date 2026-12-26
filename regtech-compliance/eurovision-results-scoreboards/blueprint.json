@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Eurovision Results & Scoreboards",
+  "name": "Get Eurovision results and scoreboards with Apify",
   "flow": [
     {
       "id": 1,

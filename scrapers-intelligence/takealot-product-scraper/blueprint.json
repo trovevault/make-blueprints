@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Takealot Product Scraper",
+  "name": "Scrape Takealot product data and prices with Apify",
   "flow": [
     {
       "id": 1,

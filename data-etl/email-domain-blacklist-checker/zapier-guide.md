@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Email Domain Blacklist Checker
+# Check if an email domain is blacklisted with Zapier
 
 Run **Email Domain Blacklist Checker** (`trovevault/email-domain-blacklist-checker`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

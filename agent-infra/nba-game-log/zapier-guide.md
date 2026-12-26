@@ -1,4 +1,4 @@
-# Zapier Integration Guide: NBA Game Log: Player & Team Match History
+# Get NBA game logs by player or team with Zapier
 
 Run **NBA Game Log: Player & Team Match History** (`trovevault/nba-game-log`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

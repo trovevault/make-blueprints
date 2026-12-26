@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Shopify SEO & Performance Auditor
+# Audit Shopify store SEO and performance with Zapier
 
 Run **Shopify SEO & Performance Auditor** (`trovevault/shopify-seo-performance-auditor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

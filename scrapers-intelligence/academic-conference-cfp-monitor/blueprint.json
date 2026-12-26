@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Academic Conference CFP & Registration Monitor",
+  "name": "Track academic conference deadlines and calls for papers with Apify",
   "flow": [
     {
       "id": 1,

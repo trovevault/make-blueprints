@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Airline Reliability & Complaint Benchmark
+# Compare US airlines by delays, cancellations, and complaints with Zapier
 
 Run **Airline Reliability & Complaint Benchmark** (`trovevault/airline-reliability-complaint-benchmark`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

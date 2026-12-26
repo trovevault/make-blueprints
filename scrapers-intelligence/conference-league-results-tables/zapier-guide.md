@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Conference League Results & Tables
+# Get UEFA Conference League results and tables with Zapier
 
 Run **Conference League Results & Tables** (`trovevault/conference-league-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

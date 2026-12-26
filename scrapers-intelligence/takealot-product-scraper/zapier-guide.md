@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Takealot Product Scraper
+# Scrape Takealot product data and prices with Zapier
 
 Run **Takealot Product Scraper** (`trovevault/takealot-product-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

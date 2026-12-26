@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Freelancer Rate Calculator - Hourly, Daily & Retainer
+# Calculate freelance hourly, daily, and retainer rates with Zapier
 
 Run **Freelancer Rate Calculator - Hourly, Daily & Retainer** (`trovevault/freelancer-rate-calculator`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

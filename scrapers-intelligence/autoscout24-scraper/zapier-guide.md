@@ -1,4 +1,4 @@
-# Zapier Integration Guide: AutoScout24 Scraper
+# Scrape AutoScout24 car listings and prices with Zapier
 
 Run **AutoScout24 Scraper** (`trovevault/autoscout24-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

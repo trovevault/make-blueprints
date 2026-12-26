@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — SEO Fields Scraper",
+  "name": "Extract title tags, meta descriptions, and SEO data in bulk with Apify",
   "flow": [
     {
       "id": 1,

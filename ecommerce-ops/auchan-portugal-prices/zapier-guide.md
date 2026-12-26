@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Auchan Portugal Prices Scraper
+# Scrape Auchan Portugal grocery prices with Zapier
 
 Run **Auchan Portugal Prices Scraper** (`trovevault/auchan-portugal-prices`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

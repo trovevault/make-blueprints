@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Spotify New Music Friday by Country",
+  "name": "Get Spotify New Music Friday tracks by country with Apify",
   "flow": [
     {
       "id": 1,

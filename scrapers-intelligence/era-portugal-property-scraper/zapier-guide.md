@@ -1,4 +1,4 @@
-# Zapier Integration Guide: ERA Portugal Property Scraper
+# Scrape ERA Portugal property listings with Zapier
 
 Run **ERA Portugal Property Scraper** (`trovevault/era-portugal-property-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

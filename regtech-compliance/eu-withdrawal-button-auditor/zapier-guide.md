@@ -1,4 +1,4 @@
-# Zapier Integration Guide: EU Withdrawal Button Compliance Auditor
+# Check online stores for the EU withdrawal button with Zapier
 
 Run **EU Withdrawal Button Compliance Auditor** (`trovevault/eu-withdrawal-button-auditor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

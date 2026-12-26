@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Cost of Living Scraper - Remote Work Score & Budget",
+  "name": "Compare cost of living between cities with Apify",
   "flow": [
     {
       "id": 1,

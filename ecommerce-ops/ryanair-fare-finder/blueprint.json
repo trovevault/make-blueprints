@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Ryanair Fare Finder",
+  "name": "Find cheap Ryanair flights with Apify",
   "flow": [
     {
       "id": 1,

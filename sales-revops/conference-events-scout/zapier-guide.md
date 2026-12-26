@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Conference Events Scout
+# Find industry conferences and events with Zapier
 
 Run **Conference Events Scout** (`trovevault/conference-events-scout`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

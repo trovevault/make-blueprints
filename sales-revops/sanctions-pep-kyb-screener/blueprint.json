@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Sanctions, PEP & Adverse-Registry KYB Screener",
+  "name": "Screen companies and people for sanctions and PEPs with Apify",
   "flow": [
     {
       "id": 1,

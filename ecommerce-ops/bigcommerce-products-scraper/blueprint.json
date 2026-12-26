@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — BigCommerce Products Scraper",
+  "name": "Scrape BigCommerce store products and prices with Apify",
   "flow": [
     {
       "id": 1,

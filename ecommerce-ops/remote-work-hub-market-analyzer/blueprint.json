@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Remote Work Hub Market Analyzer",
+  "name": "Compare cities for remote work and coworking with Apify",
   "flow": [
     {
       "id": 1,

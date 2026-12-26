@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — US & Canada Salary Calculator - State & Provincial Net Pay",
+  "name": "Calculate take-home pay in the US and Canada with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Email Subject Line A/B Test Evaluator",
+  "name": "Compare and score email subject lines with Apify",
   "flow": [
     {
       "id": 1,

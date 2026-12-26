@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — E-commerce Store Data Enricher",
+  "name": "Enrich a list of online stores with company data with Apify",
   "flow": [
     {
       "id": 1,

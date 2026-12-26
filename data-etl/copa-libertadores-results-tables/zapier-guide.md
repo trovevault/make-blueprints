@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Copa Libertadores Results & Tables
+# Get Copa Libertadores results and tables with Zapier
 
 Run **Copa Libertadores Results & Tables** (`trovevault/copa-libertadores-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

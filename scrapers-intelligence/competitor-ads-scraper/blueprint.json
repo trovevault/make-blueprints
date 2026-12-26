@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Competitor Ads Scraper",
+  "name": "Find competitor ads on Google, Meta, TikTok, and LinkedIn with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: OLX Marketplace Listings Scraper
+# Scrape OLX marketplace listings and prices with Zapier
 
 Run **OLX Marketplace Listings Scraper** (`trovevault/olx-marketplace-listings-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

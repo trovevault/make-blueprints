@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Sustainable Travel Certification Tracker
+# Find hotels with sustainable travel certifications with Zapier
 
 Run **Sustainable Travel Certification Tracker** (`trovevault/sustainable-travel-certification-tracker`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

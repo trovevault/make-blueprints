@@ -1,4 +1,4 @@
-# Zapier Integration Guide: GitHub Emerging Repositories Radar
+# Find fast-growing GitHub repositories with Zapier
 
 Run **GitHub Emerging Repositories Radar** (`trovevault/github-emerging-repositories-radar`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

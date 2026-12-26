@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Rightmove Property Discovery Scraper
+# Scrape Rightmove property listings with Zapier
 
 Run **Rightmove Property Discovery Scraper** (`trovevault/rightmove-property-discovery-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

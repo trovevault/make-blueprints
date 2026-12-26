@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Deezer Top Charts by Country
+# Get Deezer top charts by country with Zapier
 
 Run **Deezer Top Charts by Country** (`trovevault/deezer-charts-by-country`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

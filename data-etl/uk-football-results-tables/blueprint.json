@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — UK Football Results & Tables",
+  "name": "Get UK football results and Premier League tables with Apify",
   "flow": [
     {
       "id": 1,

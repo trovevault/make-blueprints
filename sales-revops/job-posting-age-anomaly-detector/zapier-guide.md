@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Job Posting Age Anomaly Detector
+# Find old and reposted job ads with Zapier
 
 Run **Job Posting Age Anomaly Detector** (`trovevault/job-posting-age-anomaly-detector`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Netherlands Football Results & Tables
+# Get Dutch football results and Eredivisie tables with Zapier
 
 Run **Netherlands Football Results & Tables** (`trovevault/netherlands-football-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

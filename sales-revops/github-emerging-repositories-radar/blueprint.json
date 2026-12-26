@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — GitHub Emerging Repositories Radar",
+  "name": "Find fast-growing GitHub repositories with Apify",
   "flow": [
     {
       "id": 1,

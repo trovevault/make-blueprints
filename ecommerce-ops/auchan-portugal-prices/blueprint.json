@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Auchan Portugal Prices Scraper",
+  "name": "Scrape Auchan Portugal grocery prices with Apify",
   "flow": [
     {
       "id": 1,

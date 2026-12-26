@@ -1,4 +1,4 @@
-# Zapier Integration Guide: NHL Game Log: Player & Team Match History
+# Get NHL game logs by player or team with Zapier
 
 Run **NHL Game Log: Player & Team Match History** (`trovevault/nhl-game-log`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

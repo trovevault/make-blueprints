@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Champions League Results & Tables
+# Get Champions League results and tables with Zapier
 
 Run **Champions League Results & Tables** (`trovevault/champions-league-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

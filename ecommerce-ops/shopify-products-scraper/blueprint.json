@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Shopify Products Scraper",
+  "name": "Scrape Shopify store products and prices with Apify",
   "flow": [
     {
       "id": 1,

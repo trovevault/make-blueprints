@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Product Price History & Deal Quality Scorer",
+  "name": "Check product price history and score deals with Apify",
   "flow": [
     {
       "id": 1,

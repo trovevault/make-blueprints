@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Kleinanzeigen Product Scraper
+# Scrape Kleinanzeigen listings and prices with Zapier
 
 Run **Kleinanzeigen Product Scraper** (`trovevault/kleinanzeigen-product-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

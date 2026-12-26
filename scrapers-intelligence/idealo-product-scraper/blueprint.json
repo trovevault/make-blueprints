@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Idealo Product Scraper",
+  "name": "Scrape idealo product prices with Apify",
   "flow": [
     {
       "id": 1,

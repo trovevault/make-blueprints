@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Apify Store README Optimizer",
+  "name": "Improve Apify Actor READMEs",
   "flow": [
     {
       "id": 1,

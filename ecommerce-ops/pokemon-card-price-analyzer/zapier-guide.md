@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Pokémon Card Price Analyzer
+# Check Pokémon card prices with Zapier
 
 Run **Pokémon Card Price Analyzer** (`trovevault/pokemon-card-price-analyzer`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

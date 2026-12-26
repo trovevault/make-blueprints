@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Subito.it Product Scraper
+# Scrape Subito.it listings and prices with Zapier
 
 Run **Subito.it Product Scraper** (`trovevault/subito-product-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

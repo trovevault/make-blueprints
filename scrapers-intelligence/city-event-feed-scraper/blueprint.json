@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — City Event Feed Scraper",
+  "name": "Find local events in any city with Apify",
   "flow": [
     {
       "id": 1,

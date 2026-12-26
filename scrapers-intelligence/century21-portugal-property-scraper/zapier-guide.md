@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Century 21 Portugal Property Scraper
+# Scrape Century 21 Portugal property listings with Zapier
 
 Run **Century 21 Portugal Property Scraper** (`trovevault/century21-portugal-property-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Tour de France Stage & Classification Tables
+# Get Tour de France stage results and standings with Zapier
 
 Run **Tour de France Stage & Classification Tables** (`trovevault/tour-de-france-stage-classification-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

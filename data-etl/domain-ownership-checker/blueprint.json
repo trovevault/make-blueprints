@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Domain Ownership Checker",
+  "name": "Look up domain owners in bulk with Apify",
   "flow": [
     {
       "id": 1,

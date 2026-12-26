@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Event Sponsorship Opportunity Finder
+# Find event sponsorship opportunities with Zapier
 
 Run **Event Sponsorship Opportunity Finder** (`trovevault/event-sponsorship-finder`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

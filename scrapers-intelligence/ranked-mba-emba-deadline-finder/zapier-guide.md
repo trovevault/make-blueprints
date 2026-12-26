@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Ranked MBA & EMBA Deadline Finder
+# Find MBA and EMBA application deadlines with Zapier
 
 Run **Ranked MBA & EMBA Deadline Finder** (`trovevault/ranked-mba-emba-deadline-finder`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

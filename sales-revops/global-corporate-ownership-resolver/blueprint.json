@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Global Corporate Ownership & UBO Graph Resolver",
+  "name": "Look up company ownership and beneficial owners with Apify",
   "flow": [
     {
       "id": 1,

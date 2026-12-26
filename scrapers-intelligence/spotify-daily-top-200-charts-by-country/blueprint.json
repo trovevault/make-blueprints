@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Spotify Top 200 Charts Scraper",
+  "name": "Get Spotify Top 200 charts by country with Apify",
   "flow": [
     {
       "id": 1,

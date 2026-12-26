@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Waterfall B2B Lead & Account Enricher",
+  "name": "Enrich B2B leads from several data sources with Apify",
   "flow": [
     {
       "id": 1,

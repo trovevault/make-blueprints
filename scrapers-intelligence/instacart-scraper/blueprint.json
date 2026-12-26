@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Instacart Scraper",
+  "name": "Scrape Instacart grocery prices with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — UFC & MMA Fight History: Fighter Records & Results",
+  "name": "Get UFC and MMA fight records by fighter with Apify",
   "flow": [
     {
       "id": 1,

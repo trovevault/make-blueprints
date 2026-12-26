@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — US Federal Contracts Scraper",
+  "name": "Find US federal contract awards by agency or keyword with Apify",
   "flow": [
     {
       "id": 1,

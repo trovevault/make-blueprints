@@ -1,4 +1,4 @@
-# Zapier Integration Guide: World Cup Results & Tables
+# Get World Cup results and tables with Zapier
 
 Run **World Cup Results & Tables** (`trovevault/world-cup-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

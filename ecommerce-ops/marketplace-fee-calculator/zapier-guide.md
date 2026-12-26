@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Marketplace Fee & Profit Calculator
+# Calculate marketplace fees and seller profit with Zapier
 
 Run **Marketplace Fee & Profit Calculator** (`trovevault/marketplace-fee-calculator`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

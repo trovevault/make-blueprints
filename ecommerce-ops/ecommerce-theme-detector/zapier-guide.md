@@ -1,4 +1,4 @@
-# Zapier Integration Guide: E-commerce Theme Detector
+# Detect the theme of Shopify and other online stores with Zapier
 
 Run **E-commerce Theme Detector** (`trovevault/ecommerce-theme-detector`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

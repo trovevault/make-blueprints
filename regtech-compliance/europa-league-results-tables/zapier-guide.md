@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Europa League Results & Tables
+# Get Europa League results and tables with Zapier
 
 Run **Europa League Results & Tables** (`trovevault/europa-league-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

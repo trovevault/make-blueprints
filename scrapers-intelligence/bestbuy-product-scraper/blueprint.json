@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Best Buy Product Scraper",
+  "name": "Scrape Best Buy product data and prices with Apify",
   "flow": [
     {
       "id": 1,

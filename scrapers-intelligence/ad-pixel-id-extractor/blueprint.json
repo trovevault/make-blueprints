@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Ad Pixel Id Extractor",
+  "name": "Find Facebook, TikTok, and Google ad pixel IDs on any website with Apify",
   "flow": [
     {
       "id": 1,

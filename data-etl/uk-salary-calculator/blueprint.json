@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — UK Salary Calculator - PAYE Net Pay by Region",
+  "name": "Calculate UK take-home pay by region with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — AI Commerce Agent Readiness Auditor",
+  "name": "Check if an online store is ready for AI shopping agents with Apify",
   "flow": [
     {
       "id": 1,

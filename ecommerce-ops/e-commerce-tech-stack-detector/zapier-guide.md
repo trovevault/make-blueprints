@@ -1,4 +1,4 @@
-# Zapier Integration Guide: E-Commerce Tech Stack Detector
+# Detect the tech stack of online stores with Zapier
 
 Run **E-Commerce Tech Stack Detector** (`trovevault/e-commerce-tech-stack-detector`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

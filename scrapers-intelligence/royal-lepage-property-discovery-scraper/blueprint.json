@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Royal LePage Property Discovery Scraper",
+  "name": "Scrape Royal LePage property listings in Canada with Apify",
   "flow": [
     {
       "id": 1,

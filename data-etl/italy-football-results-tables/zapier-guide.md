@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Italy Football Results & Tables
+# Get Italian football results and Serie A tables with Zapier
 
 Run **Italy Football Results & Tables** (`trovevault/italy-football-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

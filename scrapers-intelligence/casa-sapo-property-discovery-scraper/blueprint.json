@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — CASA SAPO Property Discovery Scraper",
+  "name": "Scrape CASA SAPO property listings in Portugal with Apify",
   "flow": [
     {
       "id": 1,

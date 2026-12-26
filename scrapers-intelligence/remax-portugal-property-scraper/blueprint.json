@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — RE/MAX Portugal Property Scraper",
+  "name": "Scrape RE/MAX Portugal property listings with Apify",
   "flow": [
     {
       "id": 1,

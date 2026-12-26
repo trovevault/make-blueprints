@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Marketplace Fee & Profit Calculator",
+  "name": "Calculate marketplace fees and seller profit with Apify",
   "flow": [
     {
       "id": 1,

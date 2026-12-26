@@ -1,4 +1,4 @@
-# Zapier Integration Guide: E-commerce Store Data Enricher
+# Enrich a list of online stores with company data with Zapier
 
 Run **E-commerce Store Data Enricher** (`trovevault/e-commerce-store-data-enricher`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

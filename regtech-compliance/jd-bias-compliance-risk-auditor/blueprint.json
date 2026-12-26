@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Job Description Bias And Risk Auditor",
+  "name": "Check job descriptions for biased language with Apify",
   "flow": [
     {
       "id": 1,

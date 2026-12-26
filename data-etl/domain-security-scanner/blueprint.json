@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Domain Security Scanner",
+  "name": "Scan domains for malware, phishing, and blacklists with Apify",
   "flow": [
     {
       "id": 1,

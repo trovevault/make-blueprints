@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Shopify Products Scraper
+# Scrape Shopify store products and prices with Zapier
 
 Run **Shopify Products Scraper** (`trovevault/shopify-products-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

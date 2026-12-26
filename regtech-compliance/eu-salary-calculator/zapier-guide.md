@@ -1,4 +1,4 @@
-# Zapier Integration Guide: EU Salary Calculator - Net Pay Across All 27 EU Countries
+# Calculate net salary in all 27 EU countries with Zapier
 
 Run **EU Salary Calculator - Net Pay Across All 27 EU Countries** (`trovevault/eu-salary-calculator`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

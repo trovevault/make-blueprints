@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Cross-Platform Music Chart Tracker
+# Compare music charts across streaming platforms with Zapier
 
 Run **Cross-Platform Music Chart Tracker** (`trovevault/cross-platform-music-chart-tracker`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

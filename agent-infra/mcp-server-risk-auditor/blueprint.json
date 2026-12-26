@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — MCP Server Risk Auditor",
+  "name": "Audit MCP servers for security risks with Apify",
   "flow": [
     {
       "id": 1,

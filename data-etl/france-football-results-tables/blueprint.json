@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — France Football Results & Tables",
+  "name": "Get French football results and Ligue 1 tables with Apify",
   "flow": [
     {
       "id": 1,

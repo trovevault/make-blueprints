@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Giro d'Italia Stage & Classification Tables
+# Get Giro d'Italia stage results and standings with Zapier
 
 Run **Giro d'Italia Stage & Classification Tables** (`trovevault/giro-ditalia-stage-classification-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

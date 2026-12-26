@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — US EV Charger Area Monitor",
+  "name": "Find EV charging stations in any US area with Apify",
   "flow": [
     {
       "id": 1,

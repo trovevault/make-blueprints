@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Formula 1 Race History: Driver & Team Results",
+  "name": "Get Formula 1 race results by driver or team with Apify",
   "flow": [
     {
       "id": 1,

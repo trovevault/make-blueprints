@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Zomato Scraper
+# Scrape Zomato restaurants and ratings in India with Zapier
 
 Run **Zomato Scraper** (`trovevault/zomato-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

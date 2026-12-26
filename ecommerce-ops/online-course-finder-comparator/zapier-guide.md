@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Online Course Finder & Comparator
+# Compare Coursera and Skillshare courses by topic with Zapier
 
 Run **Online Course Finder & Comparator** (`trovevault/online-course-finder-comparator`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

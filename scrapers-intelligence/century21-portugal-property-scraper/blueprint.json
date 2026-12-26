@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Century 21 Portugal Property Scraper",
+  "name": "Scrape Century 21 Portugal property listings with Apify",
   "flow": [
     {
       "id": 1,

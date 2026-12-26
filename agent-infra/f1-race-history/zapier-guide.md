@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Formula 1 Race History: Driver & Team Results
+# Get Formula 1 race results by driver or team with Zapier
 
 Run **Formula 1 Race History: Driver & Team Results** (`trovevault/f1-race-history`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Email Subject Line A/B Test Evaluator
+# Compare and score email subject lines with Zapier
 
 Run **Email Subject Line A/B Test Evaluator** (`trovevault/email-subject-line-evaluator`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

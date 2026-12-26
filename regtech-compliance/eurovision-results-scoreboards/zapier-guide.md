@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Eurovision Results & Scoreboards
+# Get Eurovision results and scoreboards with Zapier
 
 Run **Eurovision Results & Scoreboards** (`trovevault/eurovision-results-scoreboards`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

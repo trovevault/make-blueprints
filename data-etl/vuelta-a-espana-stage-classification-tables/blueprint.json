@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Vuelta a Espana Stage & Classification Tables",
+  "name": "Get Vuelta a España stage results and standings with Apify",
   "flow": [
     {
       "id": 1,

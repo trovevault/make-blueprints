@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Steam Game Price Tracker",
+  "name": "Track Steam game prices and discounts with Apify",
   "flow": [
     {
       "id": 1,

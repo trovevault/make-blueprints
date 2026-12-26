@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Hotel & Stay Price Comparison",
+  "name": "Compare hotel prices for a stay with Apify",
   "flow": [
     {
       "id": 1,

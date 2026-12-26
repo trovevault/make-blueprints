@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Shopware Products Scraper
+# Scrape Shopware store products and prices with Zapier
 
 Run **Shopware Products Scraper** (`trovevault/shopware-products-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

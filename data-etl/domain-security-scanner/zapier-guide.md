@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Domain Security Scanner
+# Scan domains for malware, phishing, and blacklists with Zapier
 
 Run **Domain Security Scanner** (`trovevault/domain-security-scanner`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

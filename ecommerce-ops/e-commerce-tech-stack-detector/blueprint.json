@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — E-Commerce Tech Stack Detector",
+  "name": "Detect the tech stack of online stores with Apify",
   "flow": [
     {
       "id": 1,

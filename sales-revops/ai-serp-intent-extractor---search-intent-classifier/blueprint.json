@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — SERP Intent Extractor - Search Intent Classifier",
+  "name": "Classify search intent from Google results with Apify",
   "flow": [
     {
       "id": 1,

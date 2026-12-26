@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Product Scam Risk Checker
+# Check if an online store is a scam with Zapier
 
 Run **Product Scam Risk Checker** (`trovevault/product-scam-risk-checker`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Apify Store README Optimizer
+# Improve Apify Actor READMEs with Zapier
 
 Run **Apify Store README Optimizer** (`trovevault/apify-store-readme-optimizer`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Luma Attendee Profile Exporter
+# Export Luma event attendees with Zapier
 
 Run **Luma Attendee Profile Exporter** (`trovevault/luma-attendee-profile-exporter`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

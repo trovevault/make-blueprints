@@ -1,4 +1,4 @@
-# Zapier Integration Guide: MLB Game Log: Player & Team Match History
+# Get MLB game logs by player or team with Zapier
 
 Run **MLB Game Log: Player & Team Match History** (`trovevault/mlb-game-log`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

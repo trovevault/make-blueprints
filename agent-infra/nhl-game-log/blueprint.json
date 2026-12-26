@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — NHL Game Log: Player & Team Match History",
+  "name": "Get NHL game logs by player or team with Apify",
   "flow": [
     {
       "id": 1,

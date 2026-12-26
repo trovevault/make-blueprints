@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Quarterly Earnings Monitor",
+  "name": "Track quarterly earnings reports with Apify",
   "flow": [
     {
       "id": 1,

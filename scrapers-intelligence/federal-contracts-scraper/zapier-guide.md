@@ -1,4 +1,4 @@
-# Zapier Integration Guide: US Federal Contracts Scraper
+# Find US federal contract awards by agency or keyword with Zapier
 
 Run **US Federal Contracts Scraper** (`trovevault/federal-contracts-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Cross-Platform Music Chart Tracker",
+  "name": "Compare music charts across streaming platforms with Apify",
   "flow": [
     {
       "id": 1,

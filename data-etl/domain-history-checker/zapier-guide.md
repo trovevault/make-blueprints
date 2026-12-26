@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Domain History Checker
+# Check domain history and age in bulk with Zapier
 
 Run **Domain History Checker** (`trovevault/domain-history-checker`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

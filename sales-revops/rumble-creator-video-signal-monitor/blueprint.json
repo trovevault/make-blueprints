@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Rumble Creator & Video Signal Monitor",
+  "name": "Track Rumble creators and videos with Apify",
   "flow": [
     {
       "id": 1,

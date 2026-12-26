@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Swiggy Scraper",
+  "name": "Scrape Swiggy restaurants and ratings in India with Apify",
   "flow": [
     {
       "id": 1,

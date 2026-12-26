@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Domain History Checker",
+  "name": "Check domain history and age in bulk with Apify",
   "flow": [
     {
       "id": 1,

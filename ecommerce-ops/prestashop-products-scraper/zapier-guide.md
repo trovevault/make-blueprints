@@ -1,4 +1,4 @@
-# Zapier Integration Guide: PrestaShop Products Scraper
+# Scrape PrestaShop store products and prices with Zapier
 
 Run **PrestaShop Products Scraper** (`trovevault/prestashop-products-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

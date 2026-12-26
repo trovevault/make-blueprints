@@ -1,4 +1,4 @@
-# Zapier Integration Guide: OLX Portugal Property Scraper
+# Scrape OLX Portugal property listings with Zapier
 
 Run **OLX Portugal Property Scraper** (`trovevault/olx-portugal-property-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

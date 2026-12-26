@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Movie Box Office Tracker",
+  "name": "Track movie box office revenue with Apify",
   "flow": [
     {
       "id": 1,

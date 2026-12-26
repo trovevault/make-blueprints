@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Subito.it Product Scraper",
+  "name": "Scrape Subito.it listings and prices with Apify",
   "flow": [
     {
       "id": 1,

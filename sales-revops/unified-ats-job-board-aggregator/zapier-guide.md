@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Unified ATS Job Board Aggregator
+# Collect jobs from Greenhouse, Lever, Ashby, and Workable with Zapier
 
 Run **Unified ATS Job Board Aggregator** (`trovevault/unified-ats-job-board-aggregator`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

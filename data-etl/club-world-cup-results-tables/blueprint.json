@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Club World Cup Results & Tables",
+  "name": "Get Club World Cup results and tables with Apify",
   "flow": [
     {
       "id": 1,

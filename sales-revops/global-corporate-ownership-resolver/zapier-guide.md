@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Global Corporate Ownership & UBO Graph Resolver
+# Look up company ownership and beneficial owners with Zapier
 
 Run **Global Corporate Ownership & UBO Graph Resolver** (`trovevault/global-corporate-ownership-resolver`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

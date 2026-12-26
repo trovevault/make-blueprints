@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Swiggy Scraper
+# Scrape Swiggy restaurants and ratings in India with Zapier
 
 Run **Swiggy Scraper** (`trovevault/swiggy-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

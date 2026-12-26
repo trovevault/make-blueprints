@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Vinted Scraper & New Listing Monitor
+# Scrape Vinted listings and find new items with Zapier
 
 Run **Vinted Scraper & New Listing Monitor** (`trovevault/vinted-scraper-monitor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

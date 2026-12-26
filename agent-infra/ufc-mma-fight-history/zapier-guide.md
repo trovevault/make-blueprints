@@ -1,4 +1,4 @@
-# Zapier Integration Guide: UFC & MMA Fight History: Fighter Records & Results
+# Get UFC and MMA fight records by fighter with Zapier
 
 Run **UFC & MMA Fight History: Fighter Records & Results** (`trovevault/ufc-mma-fight-history`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

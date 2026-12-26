@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Portugal Supermarket Prices Scraper
+# Compare supermarket prices in Portugal with Zapier
 
 Run **Portugal Supermarket Prices Scraper** (`trovevault/portugal-supermarket-prices`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

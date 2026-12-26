@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Redfin Property Discovery Scraper",
+  "name": "Scrape Redfin property listings with Apify",
   "flow": [
     {
       "id": 1,

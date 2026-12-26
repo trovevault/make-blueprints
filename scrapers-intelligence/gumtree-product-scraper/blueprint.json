@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Gumtree Product Scraper",
+  "name": "Scrape Gumtree listings and prices with Apify",
   "flow": [
     {
       "id": 1,

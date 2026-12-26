@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Apple Music & iTunes Top Charts by Country",
+  "name": "Get Apple Music and iTunes top charts by country with Apify",
   "flow": [
     {
       "id": 1,

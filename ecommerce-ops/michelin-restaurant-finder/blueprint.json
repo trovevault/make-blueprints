@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Michelin Restaurant Finder",
+  "name": "Find Michelin Guide restaurants by location with Apify",
   "flow": [
     {
       "id": 1,

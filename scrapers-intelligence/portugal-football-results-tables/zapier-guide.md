@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Portugal Football Results & Tables
+# Get Portuguese football results and Primeira Liga tables with Zapier
 
 Run **Portugal Football Results & Tables** (`trovevault/portugal-football-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

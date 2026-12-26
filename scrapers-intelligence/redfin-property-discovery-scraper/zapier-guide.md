@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Redfin Property Discovery Scraper
+# Scrape Redfin property listings with Zapier
 
 Run **Redfin Property Discovery Scraper** (`trovevault/redfin-property-discovery-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

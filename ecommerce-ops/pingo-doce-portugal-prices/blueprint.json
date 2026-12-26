@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Pingo Doce Portugal Prices Scraper",
+  "name": "Scrape Pingo Doce grocery prices in Portugal with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Instacart Scraper
+# Scrape Instacart grocery prices with Zapier
 
 Run **Instacart Scraper** (`trovevault/instacart-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

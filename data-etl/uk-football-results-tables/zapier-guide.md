@@ -1,4 +1,4 @@
-# Zapier Integration Guide: UK Football Results & Tables
+# Get UK football results and Premier League tables with Zapier
 
 Run **UK Football Results & Tables** (`trovevault/uk-football-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

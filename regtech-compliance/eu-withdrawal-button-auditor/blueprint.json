@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — EU Withdrawal Button Compliance Auditor",
+  "name": "Check online stores for the EU withdrawal button with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Job Description Bias And Risk Auditor
+# Check job descriptions for biased language with Zapier
 
 Run **Job Description Bias And Risk Auditor** (`trovevault/jd-bias-compliance-risk-auditor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

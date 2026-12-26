@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Sanctions, PEP & Adverse-Registry KYB Screener
+# Screen companies and people for sanctions and PEPs with Zapier
 
 Run **Sanctions, PEP & Adverse-Registry KYB Screener** (`trovevault/sanctions-pep-kyb-screener`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

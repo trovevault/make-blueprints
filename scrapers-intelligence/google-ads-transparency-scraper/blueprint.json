@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Google Ads Transparency Scraper",
+  "name": "Scrape competitor ads from Google Ads Transparency Center with Apify",
   "flow": [
     {
       "id": 1,

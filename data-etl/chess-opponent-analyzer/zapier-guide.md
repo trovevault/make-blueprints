@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Chess Opponent Analyzer
+# Analyze a chess opponent's games and openings with Zapier
 
 Run **Chess Opponent Analyzer** (`trovevault/chess-opponent-analyzer`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

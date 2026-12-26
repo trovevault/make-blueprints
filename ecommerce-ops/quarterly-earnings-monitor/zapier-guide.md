@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Quarterly Earnings Monitor
+# Track quarterly earnings reports with Zapier
 
 Run **Quarterly Earnings Monitor** (`trovevault/quarterly-earnings-monitor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

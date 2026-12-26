@@ -1,4 +1,4 @@
-# Zapier Integration Guide: France Football Results & Tables
+# Get French football results and Ligue 1 tables with Zapier
 
 Run **France Football Results & Tables** (`trovevault/france-football-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

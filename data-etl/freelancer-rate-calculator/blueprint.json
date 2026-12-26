@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Freelancer Rate Calculator - Hourly, Daily & Retainer",
+  "name": "Calculate freelance hourly, daily, and retainer rates with Apify",
   "flow": [
     {
       "id": 1,

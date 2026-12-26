@@ -1,4 +1,4 @@
-# Zapier Integration Guide: US EV Charger Area Monitor
+# Find EV charging stations in any US area with Zapier
 
 Run **US EV Charger Area Monitor** (`trovevault/us-ev-charger-area-monitor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

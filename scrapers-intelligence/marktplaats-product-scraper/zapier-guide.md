@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Marktplaats Product Scraper
+# Scrape Marktplaats listings and prices with Zapier
 
 Run **Marktplaats Product Scraper** (`trovevault/marktplaats-product-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

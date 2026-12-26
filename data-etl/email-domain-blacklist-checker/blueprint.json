@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Email Domain Blacklist Checker",
+  "name": "Check if an email domain is blacklisted with Apify",
   "flow": [
     {
       "id": 1,

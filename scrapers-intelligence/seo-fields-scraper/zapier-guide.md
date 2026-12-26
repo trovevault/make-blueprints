@@ -1,4 +1,4 @@
-# Zapier Integration Guide: SEO Fields Scraper
+# Extract title tags, meta descriptions, and SEO data in bulk with Zapier
 
 Run **SEO Fields Scraper** (`trovevault/seo-fields-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

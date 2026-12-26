@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Email List Hygiene
+# Clean and verify an email list with Zapier
 
 Run **Email List Hygiene** (`trovevault/email-list-hygiene`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

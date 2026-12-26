@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Chess Opponent Analyzer",
+  "name": "Analyze a chess opponent's games and openings with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Encar Scraper
+# Scrape Encar used car listings in Korea with Zapier
 
 Run **Encar Scraper** (`trovevault/encar-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

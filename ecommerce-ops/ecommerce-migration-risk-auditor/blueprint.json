@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — E-Commerce Migration Risk Auditor",
+  "name": "Audit an online store before a platform migration with Apify",
   "flow": [
     {
       "id": 1,

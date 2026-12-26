@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Competitor Battle Card Generator
+# Create sales battle cards for competitors with Zapier
 
 Run **Competitor Battle Card Generator** (`trovevault/competitor-battle-card-generator`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

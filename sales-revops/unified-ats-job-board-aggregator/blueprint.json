@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Unified ATS Job Board Aggregator",
+  "name": "Collect jobs from Greenhouse, Lever, Ashby, and Workable with Apify",
   "flow": [
     {
       "id": 1,

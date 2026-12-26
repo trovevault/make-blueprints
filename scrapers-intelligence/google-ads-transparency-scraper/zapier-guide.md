@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Google Ads Transparency Scraper
+# Scrape competitor ads from Google Ads Transparency Center with Zapier
 
 Run **Google Ads Transparency Scraper** (`trovevault/google-ads-transparency-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: UEFA Euro Results & Tables
+# Get UEFA Euro results and tables with Zapier
 
 Run **UEFA Euro Results & Tables** (`trovevault/uefa-euro-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

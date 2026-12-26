@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Idealo Product Scraper
+# Scrape idealo product prices with Zapier
 
 Run **Idealo Product Scraper** (`trovevault/idealo-product-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

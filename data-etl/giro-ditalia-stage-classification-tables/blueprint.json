@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Giro d'Italia Stage & Classification Tables",
+  "name": "Get Giro d'Italia stage results and standings with Apify",
   "flow": [
     {
       "id": 1,

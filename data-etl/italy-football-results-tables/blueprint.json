@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Italy Football Results & Tables",
+  "name": "Get Italian football results and Serie A tables with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Turkey Football Results & Tables
+# Get Turkish football results and Super Lig tables with Zapier
 
 Run **Turkey Football Results & Tables** (`trovevault/turkey-football-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

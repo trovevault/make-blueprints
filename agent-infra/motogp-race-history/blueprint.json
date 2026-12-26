@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — MotoGP Race History: Rider Results incl. Sprints",
+  "name": "Get MotoGP race and sprint results by rider with Apify",
   "flow": [
     {
       "id": 1,

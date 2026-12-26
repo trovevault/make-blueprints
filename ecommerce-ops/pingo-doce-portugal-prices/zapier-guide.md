@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Pingo Doce Portugal Prices Scraper
+# Scrape Pingo Doce grocery prices in Portugal with Zapier
 
 Run **Pingo Doce Portugal Prices Scraper** (`trovevault/pingo-doce-portugal-prices`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

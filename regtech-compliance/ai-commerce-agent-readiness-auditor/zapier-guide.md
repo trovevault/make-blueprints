@@ -1,4 +1,4 @@
-# Zapier Integration Guide: AI Commerce Agent Readiness Auditor
+# Check if an online store is ready for AI shopping agents with Zapier
 
 Run **AI Commerce Agent Readiness Auditor** (`trovevault/ai-commerce-agent-readiness-auditor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Imovirtual Property Discovery Scraper",
+  "name": "Scrape Imovirtual property listings in Portugal with Apify",
   "flow": [
     {
       "id": 1,

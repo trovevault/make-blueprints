@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — GEO & AI-Readiness Auditor",
+  "name": "Audit a website for AI search visibility with Apify",
   "flow": [
     {
       "id": 1,

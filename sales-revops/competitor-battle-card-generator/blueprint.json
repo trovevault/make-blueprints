@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Competitor Battle Card Generator",
+  "name": "Create sales battle cards for competitors with Apify",
   "flow": [
     {
       "id": 1,

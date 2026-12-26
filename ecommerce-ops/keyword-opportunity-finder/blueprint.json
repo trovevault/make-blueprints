@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Keyword Opportunity Finder",
+  "name": "Find keyword ideas from People Also Ask questions with Apify",
   "flow": [
     {
       "id": 1,

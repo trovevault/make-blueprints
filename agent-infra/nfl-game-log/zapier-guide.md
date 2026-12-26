@@ -1,4 +1,4 @@
-# Zapier Integration Guide: NFL Game Log: Player & Team Match History
+# Get NFL game logs by player or team with Zapier
 
 Run **NFL Game Log: Player & Team Match History** (`trovevault/nfl-game-log`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

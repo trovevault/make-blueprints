@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — CRM Hygiene & Deduplication Engine",
+  "name": "Find and merge duplicate CRM contacts with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Ad Pixel Id Extractor
+# Find Facebook, TikTok, and Google ad pixel IDs on any website with Zapier
 
 Run **Ad Pixel Id Extractor** (`trovevault/ad-pixel-id-extractor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

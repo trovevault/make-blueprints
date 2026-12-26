@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — MCP Tool Description Optimizer",
+  "name": "Improve MCP tool descriptions for AI agents with Apify",
   "flow": [
     {
       "id": 1,

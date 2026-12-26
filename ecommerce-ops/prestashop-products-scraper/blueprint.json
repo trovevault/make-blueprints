@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — PrestaShop Products Scraper",
+  "name": "Scrape PrestaShop store products and prices with Apify",
   "flow": [
     {
       "id": 1,

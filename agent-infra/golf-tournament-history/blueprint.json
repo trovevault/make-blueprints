@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Golf Tournament History: PGA, LPGA, DP World & LIV Results",
+  "name": "Get golf results from PGA, LPGA, DP World, and LIV with Apify",
   "flow": [
     {
       "id": 1,

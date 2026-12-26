@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — NFL Game Log: Player & Team Match History",
+  "name": "Get NFL game logs by player or team with Apify",
   "flow": [
     {
       "id": 1,

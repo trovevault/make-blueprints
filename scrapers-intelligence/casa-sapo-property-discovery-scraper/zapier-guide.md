@@ -1,4 +1,4 @@
-# Zapier Integration Guide: CASA SAPO Property Discovery Scraper
+# Scrape CASA SAPO property listings in Portugal with Zapier
 
 Run **CASA SAPO Property Discovery Scraper** (`trovevault/casa-sapo-property-discovery-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

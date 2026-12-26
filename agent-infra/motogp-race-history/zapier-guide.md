@@ -1,4 +1,4 @@
-# Zapier Integration Guide: MotoGP Race History: Rider Results incl. Sprints
+# Get MotoGP race and sprint results by rider with Zapier
 
 Run **MotoGP Race History: Rider Results incl. Sprints** (`trovevault/motogp-race-history`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

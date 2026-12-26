@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Email List Hygiene",
+  "name": "Clean and verify an email list with Apify",
   "flow": [
     {
       "id": 1,

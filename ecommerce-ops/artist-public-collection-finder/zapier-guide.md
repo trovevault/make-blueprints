@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Artist Public Collection Finder
+# Find public collection records for any artist with Zapier
 
 Run **Artist Public Collection Finder** (`trovevault/artist-public-collection-finder`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

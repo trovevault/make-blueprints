@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — CRM Account Research Agent",
+  "name": "Research CRM accounts before sales calls with Apify",
   "flow": [
     {
       "id": 1,

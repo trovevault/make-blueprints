@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Online Course Finder & Comparator",
+  "name": "Compare Coursera and Skillshare courses by topic with Apify",
   "flow": [
     {
       "id": 1,

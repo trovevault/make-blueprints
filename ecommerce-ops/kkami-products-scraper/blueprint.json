@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — KKAMI Product Scraper",
+  "name": "Scrape KKAMI product data and prices with Apify",
   "flow": [
     {
       "id": 1,

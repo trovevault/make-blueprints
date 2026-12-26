@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Remote Work Hub Market Analyzer
+# Compare cities for remote work and coworking with Zapier
 
 Run **Remote Work Hub Market Analyzer** (`trovevault/remote-work-hub-market-analyzer`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Deezer Top Charts by Country",
+  "name": "Get Deezer top charts by country with Apify",
   "flow": [
     {
       "id": 1,

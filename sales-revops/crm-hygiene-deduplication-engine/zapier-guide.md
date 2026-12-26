@@ -1,4 +1,4 @@
-# Zapier Integration Guide: CRM Hygiene & Deduplication Engine
+# Find and merge duplicate CRM contacts with Zapier
 
 Run **CRM Hygiene & Deduplication Engine** (`trovevault/crm-hygiene-deduplication-engine`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

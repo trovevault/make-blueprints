@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Marktplaats Product Scraper",
+  "name": "Scrape Marktplaats listings and prices with Apify",
   "flow": [
     {
       "id": 1,

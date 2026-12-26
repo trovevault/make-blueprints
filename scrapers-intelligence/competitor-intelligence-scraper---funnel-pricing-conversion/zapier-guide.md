@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Competitor Intelligence Scraper – Funnel, Pricing & Conversion
+# Analyze competitor websites, pricing, and funnels with Zapier
 
 Run **Competitor Intelligence Scraper – Funnel, Pricing & Conversion** (`trovevault/competitor-intelligence-scraper---funnel-pricing-conversion`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

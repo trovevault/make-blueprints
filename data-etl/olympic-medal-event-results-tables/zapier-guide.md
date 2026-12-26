@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Olympic Medal & Event Results Tables
+# Get Olympic medal tables and event results with Zapier
 
 Run **Olympic Medal & Event Results Tables** (`trovevault/olympic-medal-event-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: German Football Results & Tables
+# Get German football results and Bundesliga tables with Zapier
 
 Run **German Football Results & Tables** (`trovevault/german-football-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

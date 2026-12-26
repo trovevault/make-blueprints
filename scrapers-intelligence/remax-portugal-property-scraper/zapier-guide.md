@@ -1,4 +1,4 @@
-# Zapier Integration Guide: RE/MAX Portugal Property Scraper
+# Scrape RE/MAX Portugal property listings with Zapier
 
 Run **RE/MAX Portugal Property Scraper** (`trovevault/remax-portugal-property-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

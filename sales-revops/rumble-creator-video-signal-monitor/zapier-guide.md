@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Rumble Creator & Video Signal Monitor
+# Track Rumble creators and videos with Zapier
 
 Run **Rumble Creator & Video Signal Monitor** (`trovevault/rumble-creator-video-signal-monitor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

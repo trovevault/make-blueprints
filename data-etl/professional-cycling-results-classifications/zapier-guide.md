@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Professional Cycling Results & Classifications
+# Get professional cycling results and standings with Zapier
 
 Run **Professional Cycling Results & Classifications** (`trovevault/professional-cycling-results-classifications`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

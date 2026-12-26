@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Competitor Ads Scraper
+# Find competitor ads on Google, Meta, TikTok, and LinkedIn with Zapier
 
 Run **Competitor Ads Scraper** (`trovevault/competitor-ads-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

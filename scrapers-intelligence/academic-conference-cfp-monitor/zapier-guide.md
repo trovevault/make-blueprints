@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Academic Conference CFP & Registration Monitor
+# Track academic conference deadlines and calls for papers with Zapier
 
 Run **Academic Conference CFP & Registration Monitor** (`trovevault/academic-conference-cfp-monitor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

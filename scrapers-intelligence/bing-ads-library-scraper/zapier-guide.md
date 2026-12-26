@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Microsoft Bing Ads Library Scraper
+# Scrape competitor ads from the Microsoft Bing Ads Library with Zapier
 
 Run **Microsoft Bing Ads Library Scraper** (`trovevault/bing-ads-library-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

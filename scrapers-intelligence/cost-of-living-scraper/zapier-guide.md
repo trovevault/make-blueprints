@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Cost of Living Scraper - Remote Work Score & Budget
+# Compare cost of living between cities with Zapier
 
 Run **Cost of Living Scraper - Remote Work Score & Budget** (`trovevault/cost-of-living-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

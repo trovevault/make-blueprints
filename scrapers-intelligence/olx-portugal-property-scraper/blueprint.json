@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — OLX Portugal Property Scraper",
+  "name": "Scrape OLX Portugal property listings with Apify",
   "flow": [
     {
       "id": 1,

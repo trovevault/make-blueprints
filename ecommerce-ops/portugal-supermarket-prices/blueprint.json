@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Portugal Supermarket Prices Scraper",
+  "name": "Compare supermarket prices in Portugal with Apify",
   "flow": [
     {
       "id": 1,

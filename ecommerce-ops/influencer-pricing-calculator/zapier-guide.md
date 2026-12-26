@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Influencer Pricing Calculator - Rates by Platform
+# Calculate influencer rates by platform with Zapier
 
 Run **Influencer Pricing Calculator - Rates by Platform** (`trovevault/influencer-pricing-calculator`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Cross-Border Landed Cost & Marketplace Margin Engine
+# Calculate landed cost and margin for cross-border sales with Zapier
 
 Run **Cross-Border Landed Cost & Marketplace Margin Engine** (`trovevault/cross-border-landed-cost-engine`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

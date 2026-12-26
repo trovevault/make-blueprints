@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Spotify Top 200 Charts Scraper
+# Get Spotify Top 200 charts by country with Zapier
 
 Run **Spotify Top 200 Charts Scraper** (`trovevault/spotify-daily-top-200-charts-by-country`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Microsoft Bing Ads Library Scraper",
+  "name": "Scrape competitor ads from the Microsoft Bing Ads Library with Apify",
   "flow": [
     {
       "id": 1,

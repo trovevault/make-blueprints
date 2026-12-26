@@ -1,4 +1,4 @@
-# Zapier Integration Guide: CRM Account Research Agent
+# Research CRM accounts before sales calls with Zapier
 
 Run **CRM Account Research Agent** (`trovevault/crm-account-research-agent`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

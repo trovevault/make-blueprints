@@ -1,4 +1,4 @@
-# Zapier Integration Guide: FINN Eiendom Property Discovery Scraper
+# Scrape FINN.no property listings in Norway with Zapier
 
 Run **FINN Eiendom Property Discovery Scraper** (`trovevault/finn-eiendom-property-discovery-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

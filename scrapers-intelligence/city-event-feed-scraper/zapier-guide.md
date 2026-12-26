@@ -1,4 +1,4 @@
-# Zapier Integration Guide: City Event Feed Scraper
+# Find local events in any city with Zapier
 
 Run **City Event Feed Scraper** (`trovevault/city-event-feed-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

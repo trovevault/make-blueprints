@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Olympic Medal & Event Results Tables",
+  "name": "Get Olympic medal tables and event results with Apify",
   "flow": [
     {
       "id": 1,

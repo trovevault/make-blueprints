@@ -1,4 +1,4 @@
-# Zapier Integration Guide: MCP Server Risk Auditor
+# Audit MCP servers for security risks with Zapier
 
 Run **MCP Server Risk Auditor** (`trovevault/mcp-server-risk-auditor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Hotel & Stay Price Comparison
+# Compare hotel prices for a stay with Zapier
 
 Run **Hotel & Stay Price Comparison** (`trovevault/hotel-stay-price-comparison`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

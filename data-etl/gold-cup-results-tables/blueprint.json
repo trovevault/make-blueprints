@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Gold Cup Results & Tables",
+  "name": "Get CONCACAF Gold Cup results and tables with Apify",
   "flow": [
     {
       "id": 1,

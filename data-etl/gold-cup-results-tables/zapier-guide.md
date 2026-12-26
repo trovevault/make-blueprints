@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Gold Cup Results & Tables
+# Get CONCACAF Gold Cup results and tables with Zapier
 
 Run **Gold Cup Results & Tables** (`trovevault/gold-cup-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

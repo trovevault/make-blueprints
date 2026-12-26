@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Apple Music & iTunes Top Charts by Country
+# Get Apple Music and iTunes top charts by country with Zapier
 
 Run **Apple Music & iTunes Top Charts by Country** (`trovevault/apple-music-itunes-charts-by-country`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

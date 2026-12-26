@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Executive PDF & Branded Report Generator
+# Turn data into a branded PDF report with Zapier
 
 Run **Executive PDF & Branded Report Generator** (`trovevault/executive-pdf-report-generator`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

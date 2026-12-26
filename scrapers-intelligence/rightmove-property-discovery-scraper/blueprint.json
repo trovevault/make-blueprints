@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Rightmove Property Discovery Scraper",
+  "name": "Scrape Rightmove property listings with Apify",
   "flow": [
     {
       "id": 1,

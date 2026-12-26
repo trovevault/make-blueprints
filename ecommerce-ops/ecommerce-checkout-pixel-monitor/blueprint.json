@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — E-Commerce Checkout & Conversion Pixel Synthetic Monitor",
+  "name": "Check that checkout and conversion pixels work with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: E-Commerce Migration Risk Auditor
+# Audit an online store before a platform migration with Zapier
 
 Run **E-Commerce Migration Risk Auditor** (`trovevault/ecommerce-migration-risk-auditor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

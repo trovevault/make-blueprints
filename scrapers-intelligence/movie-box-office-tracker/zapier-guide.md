@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Movie Box Office Tracker
+# Track movie box office revenue with Zapier
 
 Run **Movie Box Office Tracker** (`trovevault/movie-box-office-tracker`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

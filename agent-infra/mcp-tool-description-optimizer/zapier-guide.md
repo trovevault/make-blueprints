@@ -1,4 +1,4 @@
-# Zapier Integration Guide: MCP Tool Description Optimizer
+# Improve MCP tool descriptions for AI agents with Zapier
 
 Run **MCP Tool Description Optimizer** (`trovevault/mcp-tool-description-optimizer`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

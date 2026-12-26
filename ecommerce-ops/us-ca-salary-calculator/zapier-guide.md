@@ -1,4 +1,4 @@
-# Zapier Integration Guide: US & Canada Salary Calculator - State & Provincial Net Pay
+# Calculate take-home pay in the US and Canada with Zapier
 
 Run **US & Canada Salary Calculator - State & Provincial Net Pay** (`trovevault/us-ca-salary-calculator`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

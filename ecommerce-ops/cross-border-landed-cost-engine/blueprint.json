@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Cross-Border Landed Cost & Marketplace Margin Engine",
+  "name": "Calculate landed cost and margin for cross-border sales with Apify",
   "flow": [
     {
       "id": 1,

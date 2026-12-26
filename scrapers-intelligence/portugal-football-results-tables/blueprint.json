@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Portugal Football Results & Tables",
+  "name": "Get Portuguese football results and Primeira Liga tables with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Tour de France Stage & Classification Tables",
+  "name": "Get Tour de France stage results and standings with Apify",
   "flow": [
     {
       "id": 1,

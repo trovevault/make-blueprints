@@ -1,4 +1,4 @@
-# Zapier Integration Guide: SERP Intent Extractor - Search Intent Classifier
+# Classify search intent from Google results with Zapier
 
 Run **SERP Intent Extractor - Search Intent Classifier** (`trovevault/ai-serp-intent-extractor---search-intent-classifier`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

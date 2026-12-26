@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Spain Football Results & Tables
+# Get Spanish football results and La Liga tables with Zapier
 
 Run **Spain Football Results & Tables** (`trovevault/spain-football-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

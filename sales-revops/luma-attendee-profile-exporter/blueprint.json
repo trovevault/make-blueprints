@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Luma Attendee Profile Exporter",
+  "name": "Export Luma event attendees with Apify",
   "flow": [
     {
       "id": 1,

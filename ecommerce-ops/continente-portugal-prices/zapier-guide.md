@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Continente Portugal Prices Scraper
+# Scrape Continente Portugal grocery prices with Zapier
 
 Run **Continente Portugal Prices Scraper** (`trovevault/continente-portugal-prices`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

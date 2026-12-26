@@ -1,4 +1,4 @@
-# Zapier Integration Guide: GEO & AI-Readiness Auditor
+# Audit a website for AI search visibility with Zapier
 
 Run **GEO & AI-Readiness Auditor** (`trovevault/geo-ai-readiness-auditor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

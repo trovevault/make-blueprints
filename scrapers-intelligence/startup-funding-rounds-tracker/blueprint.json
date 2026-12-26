@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Fundraising Scraper: Startup Funding Rounds Tracker",
+  "name": "Track startup funding rounds with Apify",
   "flow": [
     {
       "id": 1,

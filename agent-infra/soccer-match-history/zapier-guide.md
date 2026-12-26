@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Football (Soccer) Match History: Player & Team Results
+# Get soccer match history by player or team with Zapier
 
 Run **Football (Soccer) Match History: Player & Team Results** (`trovevault/soccer-match-history`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

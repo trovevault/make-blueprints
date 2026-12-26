@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Portugal SNS Emergency Wait Times Tracker
+# Get hospital emergency wait times in Portugal with Zapier
 
 Run **Portugal SNS Emergency Wait Times Tracker** (`trovevault/portugal-emergency-wait-times-tracker`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

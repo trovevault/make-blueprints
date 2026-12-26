@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Best Buy Product Scraper
+# Scrape Best Buy product data and prices with Zapier
 
 Run **Best Buy Product Scraper** (`trovevault/bestbuy-product-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

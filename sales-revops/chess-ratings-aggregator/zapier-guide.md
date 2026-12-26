@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Chess Ratings Aggregator
+# Compare chess player ratings across platforms with Zapier
 
 Run **Chess Ratings Aggregator** (`trovevault/chess-ratings-aggregator`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

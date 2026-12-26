@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Ryanair Fare Finder
+# Find cheap Ryanair flights with Zapier
 
 Run **Ryanair Fare Finder** (`trovevault/ryanair-fare-finder`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

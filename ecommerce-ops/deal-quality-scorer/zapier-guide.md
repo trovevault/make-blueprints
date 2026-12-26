@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Product Price History & Deal Quality Scorer
+# Check product price history and score deals with Zapier
 
 Run **Product Price History & Deal Quality Scorer** (`trovevault/deal-quality-scorer`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

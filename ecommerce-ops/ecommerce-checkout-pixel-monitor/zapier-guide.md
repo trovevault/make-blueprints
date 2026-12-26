@@ -1,4 +1,4 @@
-# Zapier Integration Guide: E-Commerce Checkout & Conversion Pixel Synthetic Monitor
+# Check that checkout and conversion pixels work with Zapier
 
 Run **E-Commerce Checkout & Conversion Pixel Synthetic Monitor** (`trovevault/ecommerce-checkout-pixel-monitor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

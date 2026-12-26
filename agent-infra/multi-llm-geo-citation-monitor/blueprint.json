@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Multi-LLM Brand Citation & Share-of-Voice Tracker (GEO Monitor)",
+  "name": "Track brand mentions in ChatGPT and other AI answers with Apify",
   "flow": [
     {
       "id": 1,

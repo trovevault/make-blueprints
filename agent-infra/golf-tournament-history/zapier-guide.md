@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Golf Tournament History: PGA, LPGA, DP World & LIV Results
+# Get golf results from PGA, LPGA, DP World, and LIV with Zapier
 
 Run **Golf Tournament History: PGA, LPGA, DP World & LIV Results** (`trovevault/golf-tournament-history`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

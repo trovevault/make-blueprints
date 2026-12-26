@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — E-commerce Theme Detector",
+  "name": "Detect the theme of Shopify and other online stores with Apify",
   "flow": [
     {
       "id": 1,

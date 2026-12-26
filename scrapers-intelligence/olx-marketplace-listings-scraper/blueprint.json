@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — OLX Marketplace Listings Scraper",
+  "name": "Scrape OLX marketplace listings and prices with Apify",
   "flow": [
     {
       "id": 1,

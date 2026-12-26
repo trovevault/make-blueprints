@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Gumtree Product Scraper
+# Scrape Gumtree listings and prices with Zapier
 
 Run **Gumtree Product Scraper** (`trovevault/gumtree-product-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

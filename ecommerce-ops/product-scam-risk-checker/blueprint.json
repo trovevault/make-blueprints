@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Product Scam Risk Checker",
+  "name": "Check if an online store is a scam with Apify",
   "flow": [
     {
       "id": 1,

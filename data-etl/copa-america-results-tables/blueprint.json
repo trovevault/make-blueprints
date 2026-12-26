@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Copa America Results & Tables",
+  "name": "Get Copa America results and tables with Apify",
   "flow": [
     {
       "id": 1,

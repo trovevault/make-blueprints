@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — UEFA Euro Results & Tables",
+  "name": "Get UEFA Euro results and tables with Apify",
   "flow": [
     {
       "id": 1,

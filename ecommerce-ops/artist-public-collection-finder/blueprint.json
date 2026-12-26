@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Artist Public Collection Finder",
+  "name": "Find public collection records for any artist with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Waterfall B2B Lead & Account Enricher
+# Enrich B2B leads from several data sources with Zapier
 
 Run **Waterfall B2B Lead & Account Enricher** (`trovevault/waterfall-b2b-lead-enricher`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

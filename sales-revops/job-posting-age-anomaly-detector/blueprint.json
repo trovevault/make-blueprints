@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Job Posting Age Anomaly Detector",
+  "name": "Find old and reposted job ads with Apify",
   "flow": [
     {
       "id": 1,

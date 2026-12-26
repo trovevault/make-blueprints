@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Keyword Opportunity Finder
+# Find keyword ideas from People Also Ask questions with Zapier
 
 Run **Keyword Opportunity Finder** (`trovevault/keyword-opportunity-finder`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

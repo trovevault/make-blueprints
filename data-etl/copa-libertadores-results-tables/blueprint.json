@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Copa Libertadores Results & Tables",
+  "name": "Get Copa Libertadores results and tables with Apify",
   "flow": [
     {
       "id": 1,

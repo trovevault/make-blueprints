@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Wallapop Product Scraper
+# Scrape Wallapop listings and prices with Zapier
 
 Run **Wallapop Product Scraper** (`trovevault/wallapop-product-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

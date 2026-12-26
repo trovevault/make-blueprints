@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Spain Football Results & Tables",
+  "name": "Get Spanish football results and La Liga tables with Apify",
   "flow": [
     {
       "id": 1,

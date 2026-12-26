@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Vinted Scraper & New Listing Monitor",
+  "name": "Scrape Vinted listings and find new items with Apify",
   "flow": [
     {
       "id": 1,

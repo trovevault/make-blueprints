@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Copa America Results & Tables
+# Get Copa America results and tables with Zapier
 
 Run **Copa America Results & Tables** (`trovevault/copa-america-results-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Vuelta a Espana Stage & Classification Tables
+# Get Vuelta a España stage results and standings with Zapier
 
 Run **Vuelta a Espana Stage & Classification Tables** (`trovevault/vuelta-a-espana-stage-classification-tables`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

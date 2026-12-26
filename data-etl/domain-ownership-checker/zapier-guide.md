@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Domain Ownership Checker
+# Look up domain owners in bulk with Zapier
 
 Run **Domain Ownership Checker** (`trovevault/domain-ownership-checker`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

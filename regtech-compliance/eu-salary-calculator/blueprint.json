@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — EU Salary Calculator - Net Pay Across All 27 EU Countries",
+  "name": "Calculate net salary in all 27 EU countries with Apify",
   "flow": [
     {
       "id": 1,

@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Tennis Match History: ATP & WTA Player Results
+# Get ATP and WTA tennis match history by player with Zapier
 
 Run **Tennis Match History: ATP & WTA Player Results** (`trovevault/tennis-match-history`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

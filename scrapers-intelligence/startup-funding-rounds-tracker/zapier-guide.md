@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Fundraising Scraper: Startup Funding Rounds Tracker
+# Track startup funding rounds with Zapier
 
 Run **Fundraising Scraper: Startup Funding Rounds Tracker** (`trovevault/startup-funding-rounds-tracker`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

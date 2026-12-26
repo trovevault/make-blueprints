@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Shazam Charts Scraper by Country, City & Genre
+# Get Shazam charts by country, city, and genre with Zapier
 
 Run **Shazam Charts Scraper by Country, City & Genre** (`trovevault/shazam-charts-by-country-city`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

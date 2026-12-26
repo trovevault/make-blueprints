@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Netherlands Football Results & Tables",
+  "name": "Get Dutch football results and Eredivisie tables with Apify",
   "flow": [
     {
       "id": 1,

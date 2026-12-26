@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Steam Game Price Tracker
+# Track Steam game prices and discounts with Zapier
 
 Run **Steam Game Price Tracker** (`trovevault/steam-game-price-tracker`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

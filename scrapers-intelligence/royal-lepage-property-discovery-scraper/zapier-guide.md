@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Royal LePage Property Discovery Scraper
+# Scrape Royal LePage property listings in Canada with Zapier
 
 Run **Royal LePage Property Discovery Scraper** (`trovevault/royal-lepage-property-discovery-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

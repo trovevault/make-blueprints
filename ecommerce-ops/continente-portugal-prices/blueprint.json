@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Continente Portugal Prices Scraper",
+  "name": "Scrape Continente Portugal grocery prices with Apify",
   "flow": [
     {
       "id": 1,

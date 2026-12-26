@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Multi-LLM Brand Citation & Share-of-Voice Tracker (GEO Monitor)
+# Track brand mentions in ChatGPT and other AI answers with Zapier
 
 Run **Multi-LLM Brand Citation & Share-of-Voice Tracker (GEO Monitor)** (`trovevault/multi-llm-geo-citation-monitor`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

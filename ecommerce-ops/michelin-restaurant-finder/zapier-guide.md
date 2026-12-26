@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Michelin Restaurant Finder
+# Find Michelin Guide restaurants by location with Zapier
 
 Run **Michelin Restaurant Finder** (`trovevault/michelin-restaurant-finder`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

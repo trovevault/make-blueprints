@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Zomato Scraper",
+  "name": "Scrape Zomato restaurants and ratings in India with Apify",
   "flow": [
     {
       "id": 1,

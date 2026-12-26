@@ -1,4 +1,4 @@
-# Zapier Integration Guide: WooCommerce Products Scraper
+# Scrape WooCommerce store products and prices with Zapier
 
 Run **WooCommerce Products Scraper** (`trovevault/woocommerce-products-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 

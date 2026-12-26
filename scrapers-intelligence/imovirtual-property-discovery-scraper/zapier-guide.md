@@ -1,4 +1,4 @@
-# Zapier Integration Guide: Imovirtual Property Discovery Scraper
+# Scrape Imovirtual property listings in Portugal with Zapier
 
 Run **Imovirtual Property Discovery Scraper** (`trovevault/imovirtual-property-discovery-scraper`) inside any Zap using **Webhooks by Zapier** (no custom code required).
 
