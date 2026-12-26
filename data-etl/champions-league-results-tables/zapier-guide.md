@@ -15,6 +15,8 @@ Run **Champions League Results & Tables** (`trovevault/champions-league-results-
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "season": "2024-25"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

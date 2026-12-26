@@ -15,6 +15,14 @@ Run **Idealo Product Scraper** (`trovevault/idealo-product-scraper`) inside any 
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "searchTerms": [
+    "iphone 16"
+  ],
+  "countries": [
+    "de"
+  ],
+  "maxResultsPerSearch": 20
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

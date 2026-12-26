@@ -15,6 +15,10 @@ Run **Cross-Platform Music Chart Tracker** (`trovevault/cross-platform-music-cha
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "markets": [
+    "Portugal"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

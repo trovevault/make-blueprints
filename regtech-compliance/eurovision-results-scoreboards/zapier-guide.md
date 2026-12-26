@@ -15,6 +15,12 @@ Run **Eurovision Results & Scoreboards** (`trovevault/eurovision-results-scorebo
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "startYear": 2025,
+  "endYear": 2025,
+  "stages": [
+    "final"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

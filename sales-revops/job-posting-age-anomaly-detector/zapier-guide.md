@@ -15,6 +15,11 @@ Run **Job Posting Age Anomaly Detector** (`trovevault/job-posting-age-anomaly-de
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "city": "Munich",
+  "functionArea": "Software Engineering",
+  "ageThresholdDays": 60,
+  "maxResults": 5
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

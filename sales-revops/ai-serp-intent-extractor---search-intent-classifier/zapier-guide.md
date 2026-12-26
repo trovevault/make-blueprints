@@ -15,6 +15,13 @@ Run **SERP Intent Extractor - Search Intent Classifier** (`trovevault/ai-serp-in
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "keywords": [
+    "best robot vacuum cleaner",
+    "how to clean carpet",
+    "buy dyson v15",
+    "coffee shops near me"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,11 @@ Run **Best Buy Product Scraper** (`trovevault/bestbuy-product-scraper`) inside a
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "searchTerms": [
+    "wireless headphones"
+  ],
+  "maxResultsPerSearch": 20
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

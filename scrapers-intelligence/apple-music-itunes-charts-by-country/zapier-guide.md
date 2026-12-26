@@ -15,6 +15,10 @@ Run **Apple Music & iTunes Top Charts by Country** (`trovevault/apple-music-itun
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "markets": [
+    "United States"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

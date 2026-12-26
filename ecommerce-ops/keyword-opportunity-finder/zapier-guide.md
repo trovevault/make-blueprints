@@ -15,6 +15,9 @@ Run **Keyword Opportunity Finder** (`trovevault/keyword-opportunity-finder`) ins
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "keyword": "robot vacuum",
+  "maxQuestions": 3
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

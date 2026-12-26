@@ -15,6 +15,14 @@ Run **Spotify Top 200 Charts Scraper** (`trovevault/spotify-daily-top-200-charts
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "markets": [
+    "Global",
+    "United States",
+    "Brazil",
+    "Portugal"
+  ],
+  "chartType": "daily"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

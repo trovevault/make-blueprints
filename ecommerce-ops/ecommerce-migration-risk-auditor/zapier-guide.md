@@ -15,6 +15,13 @@ Run **E-Commerce Migration Risk Auditor** (`trovevault/ecommerce-migration-risk-
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "storeUrls": [
+    {
+      "url": "https://webscraper.io/test-sites/e-commerce/static",
+      "label": "demo e-commerce storefront"
+    }
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

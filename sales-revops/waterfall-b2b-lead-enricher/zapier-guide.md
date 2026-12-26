@@ -15,6 +15,11 @@ Run **Waterfall B2B Lead & Account Enricher** (`trovevault/waterfall-b2b-lead-en
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "domains": [
+    "stripe.com",
+    "apify.com"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

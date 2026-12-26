@@ -15,6 +15,8 @@ Run **UK Salary Calculator - PAYE Net Pay by Region** (`trovevault/uk-salary-cal
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "grossIncome": 45000
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

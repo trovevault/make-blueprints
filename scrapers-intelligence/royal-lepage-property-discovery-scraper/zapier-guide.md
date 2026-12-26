@@ -15,6 +15,10 @@ Run **Royal LePage Property Discovery Scraper** (`trovevault/royal-lepage-proper
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "location": "Toronto, ON",
+  "operation": "sale",
+  "propertyType": "any"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,15 @@ Run **US EV Charger Area Monitor** (`trovevault/us-ev-charger-area-monitor`) ins
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "states": [
+    "CA"
+  ],
+  "zipCodes": [],
+  "accessTypes": [
+    "public"
+  ],
+  "connectorTypes": []
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

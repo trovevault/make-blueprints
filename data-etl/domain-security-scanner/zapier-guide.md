@@ -15,6 +15,10 @@ Run **Domain Security Scanner** (`trovevault/domain-security-scanner`) inside an
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "domains": [
+    "example.com"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

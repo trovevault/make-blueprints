@@ -15,6 +15,17 @@ Run **AI Commerce Agent Readiness Auditor** (`trovevault/ai-commerce-agent-readi
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "startUrls": [
+    {
+      "url": "https://demo.saleor.io/",
+      "label": "Saleor demo storefront"
+    }
+  ],
+  "shoppingTasks": [
+    "Find a product suitable as a gift",
+    "Find shipping or delivery information"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

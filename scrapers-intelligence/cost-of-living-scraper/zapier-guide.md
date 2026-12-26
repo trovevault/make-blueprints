@@ -15,6 +15,20 @@ Run **Cost of Living Scraper - Remote Work Score & Budget** (`trovevault/cost-of
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "cities": [
+    "New York",
+    "London",
+    "Lisbon",
+    "Berlin",
+    "Bangkok",
+    "Buenos Aires",
+    "Medellin",
+    "Tallinn",
+    "Tbilisi",
+    "Bali"
+  ],
+  "referenceSalary": 80000
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,11 @@ Run **PrestaShop Products Scraper** (`trovevault/prestashop-products-scraper`) i
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "storeUrls": [
+    "https://demo-store8x.motionseed.com/en/"
+  ],
+  "maxProducts": 3
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

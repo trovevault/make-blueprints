@@ -15,6 +15,16 @@ Run **Vinted Scraper & New Listing Monitor** (`trovevault/vinted-scraper-monitor
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "mode": "scrape_current",
+  "searchTerms": [
+    "barbour jacket"
+  ],
+  "countries": [
+    "fr"
+  ],
+  "maxResultsPerSearch": 20,
+  "firstRunMode": "return_current"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

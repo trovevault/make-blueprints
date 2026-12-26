@@ -15,6 +15,14 @@ Run **Remote Work Hub Market Analyzer** (`trovevault/remote-work-hub-market-anal
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "locations": [
+    "Lisbon, Portugal"
+  ],
+  "buyerProfile": "coworking_operator",
+  "benchmarkAgainst": [
+    "Porto, Portugal"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

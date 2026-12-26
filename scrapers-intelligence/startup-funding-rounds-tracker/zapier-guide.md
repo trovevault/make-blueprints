@@ -15,6 +15,13 @@ Run **Fundraising Scraper: Startup Funding Rounds Tracker** (`trovevault/startup
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "dateRange": "last_7_days",
+  "stages": [
+    "Seed",
+    "Series A",
+    "Series B"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

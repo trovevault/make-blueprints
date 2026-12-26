@@ -15,6 +15,11 @@ Run **Artist Public Collection Finder** (`trovevault/artist-public-collection-fi
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "artistNames": [
+    "Louise Bourgeois",
+    "Leonardo da Vinci"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

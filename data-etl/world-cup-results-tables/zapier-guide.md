@@ -15,6 +15,8 @@ Run **World Cup Results & Tables** (`trovevault/world-cup-results-tables`) insid
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "year": "2026"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

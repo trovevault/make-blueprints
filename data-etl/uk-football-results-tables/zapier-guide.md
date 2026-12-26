@@ -15,6 +15,10 @@ Run **UK Football Results & Tables** (`trovevault/uk-football-results-tables`) i
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "leagues": [
+    "premier-league"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

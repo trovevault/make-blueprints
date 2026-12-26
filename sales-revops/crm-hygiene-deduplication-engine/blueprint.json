@@ -16,7 +16,7 @@
         "headers": [
           {
             "name": "Authorization",
-            "value": "Bearer {{YOUR_APIFY_TOKEN}}"
+            "value": "Bearer YOUR_APIFY_TOKEN"
           },
           {
             "name": "Content-Type",
@@ -27,8 +27,8 @@
         "bodyType": "raw",
         "parseResponse": true,
         "contentType": "application/json",
-        "data": "{}",
-        "timeout": "120",
+        "data": "{\n  \"records\": [\n    {\n      \"id\": \"crm-101\",\n      \"firstName\": \"Sarah\",\n      \"lastName\": \"Jenkins\",\n      \"email\": \"SARAH.JENKINS@ACME.COM\",\n      \"phone\": \"(415) 555-0192\",\n      \"company\": \"Acme Corp., Inc.\",\n      \"website\": \"https://www.acme.com/about\",\n      \"title\": \"VP of Revenue Operations\"\n    },\n    {\n      \"id\": \"crm-102\",\n      \"fullName\": \"Sarah Jenkins\",\n      \"email\": \"sarah.jenkins@acme.com\",\n      \"phone\": \"+1 415 555 0192\",\n      \"company\": \"Acme\",\n      \"title\": \"Vice President, RevOps\"\n    },\n    {\n      \"id\": \"crm-103\",\n      \"fullName\": \"Sara Jenkins\",\n      \"phone\": \"(415) 555-0192 ext 42\",\n      \"company\": \"Acme Inc.\",\n      \"website\": \"acme.com\"\n    },\n    {\n      \"id\": \"crm-104\",\n      \"firstName\": \"Marcus\",\n      \"lastName\": \"Vance\",\n      \"email\": \"sales@globex.io\",\n      \"phone\": \"(212) 555-0144\",\n      \"company\": \"Globex GmbH\",\n      \"title\": \"Director of Engineering\"\n    }\n  ],\n  \"defaultCountryCode\": \"US\",\n  \"fuzzyThreshold\": 0.85,\n  \"maxRecords\": 1000\n}",
+        "timeout": "300",
         "shareCookies": false
       },
       "metadata": {

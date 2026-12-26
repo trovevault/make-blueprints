@@ -16,7 +16,7 @@
         "headers": [
           {
             "name": "Authorization",
-            "value": "Bearer {{YOUR_APIFY_TOKEN}}"
+            "value": "Bearer YOUR_APIFY_TOKEN"
           },
           {
             "name": "Content-Type",
@@ -27,8 +27,8 @@
         "bodyType": "raw",
         "parseResponse": true,
         "contentType": "application/json",
-        "data": "{}",
-        "timeout": "120",
+        "data": "{\n  \"cards\": [\n    {\n      \"name\": \"Pikachu\",\n      \"set\": \"Base Set\",\n      \"number\": \"58/102\",\n      \"variant\": \"Unlimited Normal\",\n      \"candidatePrice\": 25\n    }\n  ]\n}",
+        "timeout": "300",
         "shareCookies": false
       },
       "metadata": {

@@ -15,6 +15,11 @@ Run **WooCommerce Products Scraper** (`trovevault/woocommerce-products-scraper`)
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "domains": [
+    "porterandyork.com"
+  ],
+  "maxProducts": 25
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

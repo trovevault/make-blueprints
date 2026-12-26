@@ -15,6 +15,10 @@ Run **Portugal SNS Emergency Wait Times Tracker** (`trovevault/portugal-emergenc
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "districts": [
+    "Lisboa"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

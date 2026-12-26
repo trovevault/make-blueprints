@@ -15,6 +15,14 @@ Run **SEO Fields Scraper** (`trovevault/seo-fields-scraper`) inside any Zap usin
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "startUrls": [
+    {
+      "url": "https://apify.com/",
+      "label": "Apify homepage"
+    }
+  ],
+  "maxPages": 3
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

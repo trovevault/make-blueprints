@@ -15,6 +15,12 @@ Run **Rumble Creator & Video Signal Monitor** (`trovevault/rumble-creator-video-
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "queries": [
+    "technology news"
+  ],
+  "lookbackDays": 14,
+  "maxResults": 1
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

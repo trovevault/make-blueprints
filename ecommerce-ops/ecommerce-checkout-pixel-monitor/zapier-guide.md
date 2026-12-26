@@ -15,6 +15,16 @@ Run **E-Commerce Checkout & Conversion Pixel Synthetic Monitor** (`trovevault/ec
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "productUrls": [
+    "https://www.allbirds.com/products/mens-wool-runners"
+  ],
+  "platform": "auto",
+  "expectedPixels": [
+    "meta",
+    "ga4",
+    "gtm"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

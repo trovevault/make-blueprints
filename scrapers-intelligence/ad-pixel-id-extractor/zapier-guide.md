@@ -15,6 +15,10 @@ Run **Ad Pixel Id Extractor** (`trovevault/ad-pixel-id-extractor`) inside any Za
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "urls": [
+    "https://www.allbirds.com"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

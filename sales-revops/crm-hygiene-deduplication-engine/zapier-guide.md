@@ -15,6 +15,46 @@ Run **CRM Hygiene & Deduplication Engine** (`trovevault/crm-hygiene-deduplicatio
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "records": [
+    {
+      "id": "crm-101",
+      "firstName": "Sarah",
+      "lastName": "Jenkins",
+      "email": "SARAH.JENKINS@ACME.COM",
+      "phone": "(415) 555-0192",
+      "company": "Acme Corp., Inc.",
+      "website": "https://www.acme.com/about",
+      "title": "VP of Revenue Operations"
+    },
+    {
+      "id": "crm-102",
+      "fullName": "Sarah Jenkins",
+      "email": "sarah.jenkins@acme.com",
+      "phone": "+1 415 555 0192",
+      "company": "Acme",
+      "title": "Vice President, RevOps"
+    },
+    {
+      "id": "crm-103",
+      "fullName": "Sara Jenkins",
+      "phone": "(415) 555-0192 ext 42",
+      "company": "Acme Inc.",
+      "website": "acme.com"
+    },
+    {
+      "id": "crm-104",
+      "firstName": "Marcus",
+      "lastName": "Vance",
+      "email": "sales@globex.io",
+      "phone": "(212) 555-0144",
+      "company": "Globex GmbH",
+      "title": "Director of Engineering"
+    }
+  ],
+  "defaultCountryCode": "US",
+  "fuzzyThreshold": 0.85,
+  "maxRecords": 1000
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

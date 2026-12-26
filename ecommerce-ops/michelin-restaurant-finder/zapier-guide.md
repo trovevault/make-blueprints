@@ -15,6 +15,12 @@ Run **Michelin Restaurant Finder** (`trovevault/michelin-restaurant-finder`) ins
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "cities": [
+    "Lisbon"
+  ],
+  "distinctions": [],
+  "maxRestaurantsPerCity": 3
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

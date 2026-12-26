@@ -15,6 +15,15 @@ Run **Shopify Products Scraper** (`trovevault/shopify-products-scraper`) inside 
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "domains": [
+    "https://deathwishcoffee.com"
+  ],
+  "maxProducts": 25,
+  "countries": [
+    "US"
+  ],
+  "globalMaxProducts": 100
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

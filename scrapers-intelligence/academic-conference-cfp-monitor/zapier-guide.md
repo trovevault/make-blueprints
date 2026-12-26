@@ -15,6 +15,10 @@ Run **Academic Conference CFP & Registration Monitor** (`trovevault/academic-con
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "sourceBundles": [
+    "curated-upcoming-deadlines"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

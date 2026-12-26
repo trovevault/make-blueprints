@@ -15,6 +15,12 @@ Run **E-commerce Theme Detector** (`trovevault/ecommerce-theme-detector`) inside
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "urls": [
+    "allbirds.com",
+    "brooklinen.com",
+    "woocommerce.com"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,10 @@ Run **Apify Store README Optimizer** (`trovevault/apify-store-readme-optimizer`)
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "actorIds": [
+    "trovevault/shopify-products-scraper"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

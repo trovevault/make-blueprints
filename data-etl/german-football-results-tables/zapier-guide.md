@@ -15,6 +15,10 @@ Run **German Football Results & Tables** (`trovevault/german-football-results-ta
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "leagues": [
+    "bundesliga"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

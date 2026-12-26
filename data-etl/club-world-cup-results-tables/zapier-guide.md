@@ -15,6 +15,8 @@ Run **Club World Cup Results & Tables** (`trovevault/club-world-cup-results-tabl
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "season": "2025"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

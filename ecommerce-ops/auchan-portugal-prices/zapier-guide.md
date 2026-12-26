@@ -15,6 +15,9 @@ Run **Auchan Portugal Prices Scraper** (`trovevault/auchan-portugal-prices`) ins
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "keyword": "leite",
+  "maxProductsPerSupermarket": 20
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,15 @@ Run **Executive PDF & Branded Report Generator** (`trovevault/executive-pdf-repo
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "template": "executive_report",
+  "title": "Q4 E-Commerce Margin & Performance Summary",
+  "subtitle": "Executive Briefing",
+  "companyName": "Trove Vault",
+  "primaryColor": "#0f172a",
+  "accentColor": "#09b1ba",
+  "markdownBody": "## Executive Summary\nCross-border landed cost optimization improved net margin by +2.1% across EU and UK channels.",
+  "pageSize": "A4"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

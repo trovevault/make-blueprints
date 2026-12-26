@@ -15,6 +15,16 @@ Run **Email Subject Line A/B Test Evaluator** (`trovevault/email-subject-line-ev
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "subjectLines": [
+    "Summer sale: 20% off until Sunday",
+    "Something special just landed ☀️",
+    "{{first_name}}, your summer offer is here"
+  ],
+  "campaignType": "promotion",
+  "industry": "ecommerce",
+  "audienceContext": "existing_customers",
+  "campaignTopic": "20% off the summer collection until Sunday"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

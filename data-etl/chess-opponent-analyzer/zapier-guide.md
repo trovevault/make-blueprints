@@ -15,6 +15,10 @@ Run **Chess Opponent Analyzer** (`trovevault/chess-opponent-analyzer`) inside an
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "lichessUsername": "DrNykterstein",
+  "dateFrom": "",
+  "dateTo": ""
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

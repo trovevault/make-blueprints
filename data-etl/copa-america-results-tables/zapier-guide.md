@@ -15,6 +15,8 @@ Run **Copa America Results & Tables** (`trovevault/copa-america-results-tables`)
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "season": "2024"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

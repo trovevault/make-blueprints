@@ -15,6 +15,12 @@ Run **Professional Cycling Results & Classifications** (`trovevault/professional
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "raceName": "Tour de France",
+  "year": 2024,
+  "resultScope": "winners_only",
+  "maxRankPerClassification": 1,
+  "includeStagePositions": false
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

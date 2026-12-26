@@ -15,6 +15,13 @@ Run **Chess Ratings Aggregator** (`trovevault/chess-ratings-aggregator`) inside 
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "mode": "player",
+  "topN": 1,
+  "playerName": "Magnus Carlsen",
+  "fideId": "1503014",
+  "includeChessCom": false,
+  "includeLichess": false
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

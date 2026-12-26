@@ -15,6 +15,10 @@ Run **US & Canada Salary Calculator - State & Provincial Net Pay** (`trovevault/
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "country": "US",
+  "grossIncome": 70000,
+  "state": "TX"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

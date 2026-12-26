@@ -15,6 +15,11 @@ Run **Zomato Scraper** (`trovevault/zomato-scraper`) inside any Zap using **Webh
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "searchTerms": [
+    "pizza"
+  ],
+  "maxResultsPerSearch": 20
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

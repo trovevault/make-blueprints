@@ -15,6 +15,15 @@ Run **City Event Feed Scraper** (`trovevault/city-event-feed-scraper`) inside an
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "cities": [
+    "London"
+  ],
+  "sources": [
+    "eventbrite",
+    "songkick"
+  ],
+  "maxEventsPerCity": 25
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

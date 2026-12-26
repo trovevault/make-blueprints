@@ -15,6 +15,18 @@ Run **Competitor Ads Scraper** (`trovevault/competitor-ads-scraper`) inside any 
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "targets": [
+    "Nike"
+  ],
+  "country": "FR",
+  "platforms": [
+    "google",
+    "meta",
+    "tiktok",
+    "linkedin",
+    "bing"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

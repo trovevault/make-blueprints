@@ -15,6 +15,10 @@ Run **OLX Portugal Property Scraper** (`trovevault/olx-portugal-property-scraper
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "location": "Lisbon, Portugal",
+  "operation": "sale",
+  "propertyType": "apartment"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

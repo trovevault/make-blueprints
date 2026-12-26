@@ -15,6 +15,8 @@ Run **Giro d'Italia Stage & Classification Tables** (`trovevault/giro-ditalia-st
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "year": 2024
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

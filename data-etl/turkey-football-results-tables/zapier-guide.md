@@ -15,6 +15,10 @@ Run **Turkey Football Results & Tables** (`trovevault/turkey-football-results-ta
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "leagues": [
+    "super-lig"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

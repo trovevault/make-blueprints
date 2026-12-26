@@ -15,6 +15,18 @@ Run **E-Commerce Tech Stack Detector** (`trovevault/e-commerce-tech-stack-detect
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "startUrls": [
+    {
+      "url": "https://www.allbirds.com"
+    },
+    {
+      "url": "https://www.brooklinen.com"
+    },
+    {
+      "url": "https://www.kyliecosmetics.com"
+    }
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,13 @@ Run **Email List Hygiene** (`trovevault/email-list-hygiene`) inside any Zap usin
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "emails": [
+    "valid@gmail.com",
+    "admin@example.com",
+    "user@mailinator.com",
+    "test@nonexistentdomain12345.com"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

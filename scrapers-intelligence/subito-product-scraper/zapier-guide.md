@@ -15,6 +15,12 @@ Run **Subito.it Product Scraper** (`trovevault/subito-product-scraper`) inside a
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "searchTerms": [
+    "iphone 15"
+  ],
+  "region": "italia",
+  "maxResultsPerSearch": 30
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

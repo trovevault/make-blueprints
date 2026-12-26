@@ -15,6 +15,11 @@ Run **Global Corporate Ownership & UBO Graph Resolver** (`trovevault/global-corp
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "queries": [
+    "Apple Inc",
+    "Spotify Technology"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

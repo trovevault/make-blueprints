@@ -15,6 +15,9 @@ Run **EU Salary Calculator - Net Pay Across All 27 EU Countries** (`trovevault/e
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "grossIncome": 70000,
+  "countries": []
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

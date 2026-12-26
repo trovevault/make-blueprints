@@ -15,6 +15,12 @@ Run **Portugal Supermarket Prices Scraper** (`trovevault/portugal-supermarket-pr
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "supermarkets": [
+    "continente"
+  ],
+  "keyword": "leite",
+  "maxProductsPerSupermarket": 20
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

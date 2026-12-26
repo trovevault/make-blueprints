@@ -15,6 +15,10 @@ Run **Portugal Football Results & Tables** (`trovevault/portugal-football-result
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "leagues": [
+    "primeira-liga"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

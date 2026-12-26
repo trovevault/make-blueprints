@@ -15,6 +15,29 @@ Run **Marketplace Fee & Profit Calculator** (`trovevault/marketplace-fee-calcula
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "country": "US",
+  "marketplaces": [
+    "amazon",
+    "ebay",
+    "etsy"
+  ],
+  "fulfillmentScenario": "compare",
+  "products": [
+    {
+      "sku": "ceramic-mug-12oz",
+      "productName": "12 oz ceramic mug",
+      "category": "home_kitchen",
+      "salePrice": 24.99,
+      "productCost": 6.25,
+      "shippingCharged": 4.99,
+      "shippingCostToSeller": 5.65,
+      "weightOz": 14,
+      "lengthIn": 5,
+      "widthIn": 4,
+      "heightIn": 4
+    }
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

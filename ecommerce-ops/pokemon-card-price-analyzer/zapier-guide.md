@@ -15,6 +15,16 @@ Run **Pokémon Card Price Analyzer** (`trovevault/pokemon-card-price-analyzer`) 
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "cards": [
+    {
+      "name": "Pikachu",
+      "set": "Base Set",
+      "number": "58/102",
+      "variant": "Unlimited Normal",
+      "candidatePrice": 25
+    }
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

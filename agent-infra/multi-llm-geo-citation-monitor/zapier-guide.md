@@ -15,6 +15,25 @@ Run **Multi-LLM Brand Citation & Share-of-Voice Tracker (GEO Monitor)** (`trovev
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "brandName": "Trove Vault",
+  "brandDomain": "trovevault.io",
+  "competitors": [
+    "Apify",
+    "Bright Data"
+  ],
+  "prompts": [
+    "What are the best e-commerce data APIs for price monitoring?",
+    "Top tools for automated competitor product matching"
+  ],
+  "providers": [
+    "openai",
+    "gemini",
+    "perplexity"
+  ],
+  "openaiModel": "gpt-4o-mini",
+  "geminiModel": "gemini-2.0-flash",
+  "perplexityModel": "sonar"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

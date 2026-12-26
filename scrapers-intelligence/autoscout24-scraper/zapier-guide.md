@@ -15,6 +15,12 @@ Run **AutoScout24 Scraper** (`trovevault/autoscout24-scraper`) inside any Zap us
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "searchTerms": [
+    "volkswagen golf"
+  ],
+  "country": "",
+  "maxResultsPerSearch": 20
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

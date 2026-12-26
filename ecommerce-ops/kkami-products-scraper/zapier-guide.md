@@ -15,6 +15,11 @@ Run **KKAMI Product Scraper** (`trovevault/kkami-products-scraper`) inside any Z
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "startUrls": [
+    "https://www.kkami.nl/shop/child/child-unisex/stripe-roro-tee/"
+  ],
+  "maxProducts": 1
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

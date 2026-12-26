@@ -15,6 +15,10 @@ Run **Deezer Top Charts by Country** (`trovevault/deezer-charts-by-country`) ins
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "markets": [
+    "Global"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -16,7 +16,7 @@
         "headers": [
           {
             "name": "Authorization",
-            "value": "Bearer {{YOUR_APIFY_TOKEN}}"
+            "value": "Bearer YOUR_APIFY_TOKEN"
           },
           {
             "name": "Content-Type",
@@ -27,8 +27,8 @@
         "bodyType": "raw",
         "parseResponse": true,
         "contentType": "application/json",
-        "data": "{}",
-        "timeout": "120",
+        "data": "{\n  \"sku\": \"SKU-DEMO-01\",\n  \"unitCost\": 14.5,\n  \"costCurrency\": \"USD\",\n  \"shippingCost\": 4.2,\n  \"sellingPrice\": 49.99,\n  \"sellingCurrency\": \"EUR\",\n  \"originCountry\": \"CN\",\n  \"destinationCountry\": \"DE\",\n  \"category\": \"apparel\",\n  \"marketplace\": \"amazon_fba_eu\",\n  \"weightKg\": 0.45,\n  \"returnRatePct\": 8,\n  \"targetMarginPct\": 25\n}",
+        "timeout": "300",
         "shareCookies": false
       },
       "metadata": {

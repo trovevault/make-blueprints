@@ -16,7 +16,7 @@
         "headers": [
           {
             "name": "Authorization",
-            "value": "Bearer {{YOUR_APIFY_TOKEN}}"
+            "value": "Bearer YOUR_APIFY_TOKEN"
           },
           {
             "name": "Content-Type",
@@ -27,8 +27,8 @@
         "bodyType": "raw",
         "parseResponse": true,
         "contentType": "application/json",
-        "data": "{}",
-        "timeout": "120",
+        "data": "{\n  \"startYear\": 2025,\n  \"endYear\": 2025,\n  \"stages\": [\n    \"final\"\n  ]\n}",
+        "timeout": "300",
         "shareCookies": false
       },
       "metadata": {

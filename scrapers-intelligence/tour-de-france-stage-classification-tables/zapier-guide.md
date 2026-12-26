@@ -15,6 +15,8 @@ Run **Tour de France Stage & Classification Tables** (`trovevault/tour-de-france
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "year": 2024
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

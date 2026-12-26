@@ -15,6 +15,8 @@ Run **Pingo Doce Portugal Prices Scraper** (`trovevault/pingo-doce-portugal-pric
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "keyword": "leite"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

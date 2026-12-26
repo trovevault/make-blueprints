@@ -15,6 +15,11 @@ Run **MLB Game Log: Player & Team Match History** (`trovevault/mlb-game-log`) in
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "players": [
+    "Shohei Ohtani"
+  ],
+  "maxItems": 10
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -16,7 +16,7 @@
         "headers": [
           {
             "name": "Authorization",
-            "value": "Bearer {{YOUR_APIFY_TOKEN}}"
+            "value": "Bearer YOUR_APIFY_TOKEN"
           },
           {
             "name": "Content-Type",
@@ -27,8 +27,8 @@
         "bodyType": "raw",
         "parseResponse": true,
         "contentType": "application/json",
-        "data": "{}",
-        "timeout": "120",
+        "data": "{\n  \"template\": \"executive_report\",\n  \"title\": \"Q4 E-Commerce Margin & Performance Summary\",\n  \"subtitle\": \"Executive Briefing\",\n  \"companyName\": \"Trove Vault\",\n  \"primaryColor\": \"#0f172a\",\n  \"accentColor\": \"#09b1ba\",\n  \"markdownBody\": \"## Executive Summary\\nCross-border landed cost optimization improved net margin by +2.1% across EU and UK channels.\",\n  \"pageSize\": \"A4\"\n}",
+        "timeout": "300",
         "shareCookies": false
       },
       "metadata": {

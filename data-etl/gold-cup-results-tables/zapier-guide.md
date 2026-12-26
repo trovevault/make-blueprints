@@ -15,6 +15,8 @@ Run **Gold Cup Results & Tables** (`trovevault/gold-cup-results-tables`) inside 
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "season": "2013"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

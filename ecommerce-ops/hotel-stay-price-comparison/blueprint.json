@@ -16,7 +16,7 @@
         "headers": [
           {
             "name": "Authorization",
-            "value": "Bearer {{YOUR_APIFY_TOKEN}}"
+            "value": "Bearer YOUR_APIFY_TOKEN"
           },
           {
             "name": "Content-Type",
@@ -27,8 +27,8 @@
         "bodyType": "raw",
         "parseResponse": true,
         "contentType": "application/json",
-        "data": "{}",
-        "timeout": "120",
+        "data": "{\n  \"destination\": \"Lisbon, Portugal\",\n  \"checkIn\": \"2026-09-12\",\n  \"checkOut\": \"2026-09-15\",\n  \"guests\": 2,\n  \"rooms\": 1,\n  \"accommodationTypes\": [\n    \"hotel\",\n    \"aparthotel\",\n    \"guesthouse\",\n    \"short_term_rental\"\n  ],\n  \"maxTotalPrice\": 1000,\n  \"requiredAmenities\": [],\n  \"preferredAmenities\": [],\n  \"maxResults\": 1\n}",
+        "timeout": "300",
         "shareCookies": false
       },
       "metadata": {

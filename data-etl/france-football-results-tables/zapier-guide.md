@@ -15,6 +15,10 @@ Run **France Football Results & Tables** (`trovevault/france-football-results-ta
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "leagues": [
+    "ligue-1"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

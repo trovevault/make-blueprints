@@ -15,6 +15,11 @@ Run **GEO & AI-Readiness Auditor** (`trovevault/geo-ai-readiness-auditor`) insid
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "domains": [
+    "apify.com",
+    "stripe.com"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

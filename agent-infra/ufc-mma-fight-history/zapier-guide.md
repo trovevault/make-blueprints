@@ -15,6 +15,11 @@ Run **UFC & MMA Fight History: Fighter Records & Results** (`trovevault/ufc-mma-
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "fighters": [
+    "Jon Jones"
+  ],
+  "maxItems": 10
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

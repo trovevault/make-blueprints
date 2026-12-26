@@ -15,6 +15,11 @@ Run **Microsoft Bing Ads Library Scraper** (`trovevault/bing-ads-library-scraper
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "targets": [
+    "Nike"
+  ],
+  "country": "FR"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

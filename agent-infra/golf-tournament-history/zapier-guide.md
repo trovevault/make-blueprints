@@ -15,6 +15,11 @@ Run **Golf Tournament History: PGA, LPGA, DP World & LIV Results** (`trovevault/
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "players": [
+    "Scottie Scheffler"
+  ],
+  "maxItems": 10
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

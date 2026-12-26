@@ -15,6 +15,11 @@ Run **Luma Attendee Profile Exporter** (`trovevault/luma-attendee-profile-export
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "guestStatuses": [
+    "approved"
+  ],
+  "maxGuests": 500
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,15 @@ Run **Mobile Apps Reviews, Downloads and Data** (`trovevault/mobile-apps-reviews
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "apps": [
+    "https://play.google.com/store/apps/details?id=com.duolingo",
+    "https://apps.apple.com/us/app/duolingo-language-lessons/id570060128"
+  ],
+  "countries": [
+    "us"
+  ],
+  "maxReviewsPerApp": 5
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

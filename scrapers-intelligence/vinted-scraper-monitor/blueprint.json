@@ -16,7 +16,7 @@
         "headers": [
           {
             "name": "Authorization",
-            "value": "Bearer {{YOUR_APIFY_TOKEN}}"
+            "value": "Bearer YOUR_APIFY_TOKEN"
           },
           {
             "name": "Content-Type",
@@ -27,8 +27,8 @@
         "bodyType": "raw",
         "parseResponse": true,
         "contentType": "application/json",
-        "data": "{}",
-        "timeout": "120",
+        "data": "{\n  \"mode\": \"scrape_current\",\n  \"searchTerms\": [\n    \"barbour jacket\"\n  ],\n  \"countries\": [\n    \"fr\"\n  ],\n  \"maxResultsPerSearch\": 20,\n  \"firstRunMode\": \"return_current\"\n}",
+        "timeout": "300",
         "shareCookies": false
       },
       "metadata": {

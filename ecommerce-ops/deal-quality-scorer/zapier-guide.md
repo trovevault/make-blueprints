@@ -15,6 +15,15 @@ Run **Product Price History & Deal Quality Scorer** (`trovevault/deal-quality-sc
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "productUrls": [
+    {
+      "url": "https://www.brooklinen.com/products/pride-stripe-beach-towel-last-call"
+    },
+    {
+      "url": "https://www.allbirds.com/products/mens-tree-runners"
+    }
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

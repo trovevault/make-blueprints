@@ -15,6 +15,14 @@ Run **Unified ATS Job Board Aggregator** (`trovevault/unified-ats-job-board-aggr
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "companySlugs": [
+    "stripe",
+    "openai"
+  ],
+  "atsPlatforms": [
+    "auto"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

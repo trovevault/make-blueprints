@@ -15,6 +15,15 @@ Run **Sanctions, PEP & Adverse-Registry KYB Screener** (`trovevault/sanctions-pe
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "names": [
+    "Acme Robotics Inc",
+    "Bank Melli Iran"
+  ],
+  "lists": [
+    "ofac_sdn",
+    "ofac_consolidated"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

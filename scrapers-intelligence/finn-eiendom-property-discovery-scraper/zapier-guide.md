@@ -15,6 +15,10 @@ Run **FINN Eiendom Property Discovery Scraper** (`trovevault/finn-eiendom-proper
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "location": "Oslo",
+  "operation": "sale",
+  "propertyType": "apartment"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

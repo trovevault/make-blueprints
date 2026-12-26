@@ -15,6 +15,17 @@ Run **Event Sponsorship Opportunity Finder** (`trovevault/event-sponsorship-find
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "cities": [
+    "Lisbon"
+  ],
+  "sponsorProfile": "A B2B developer-tools company seeking AI founders, technical leaders, and senior engineers for product demos and partnerships.",
+  "themes": [
+    "AI",
+    "startup founders",
+    "developer tools"
+  ],
+  "maxResults": 5
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

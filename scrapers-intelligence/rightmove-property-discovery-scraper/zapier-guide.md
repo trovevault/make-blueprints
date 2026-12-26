@@ -15,6 +15,10 @@ Run **Rightmove Property Discovery Scraper** (`trovevault/rightmove-property-dis
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "location": "London",
+  "operation": "sale",
+  "propertyType": "apartment"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

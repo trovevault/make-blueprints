@@ -15,6 +15,11 @@ Run **Formula 1 Race History: Driver & Team Results** (`trovevault/f1-race-histo
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "drivers": [
+    "Max Verstappen"
+  ],
+  "maxItems": 10
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

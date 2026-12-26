@@ -15,6 +15,13 @@ Run **Competitor Battle Card Generator** (`trovevault/competitor-battle-card-gen
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "myCompanyName": "Shopify",
+  "myCompanyWebsite": "https://www.shopify.com",
+  "competitorName": "WooCommerce",
+  "competitorWebsite": "https://woocommerce.com",
+  "targetPersona": "Head of E-Commerce",
+  "useCase": "Direct-to-consumer store launch"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

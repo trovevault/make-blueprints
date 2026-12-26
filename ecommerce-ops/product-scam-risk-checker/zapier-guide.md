@@ -15,6 +15,17 @@ Run **Product Scam Risk Checker** (`trovevault/product-scam-risk-checker`) insid
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "urls": [
+    {
+      "url": "https://webscraper.io/test-sites/e-commerce/static",
+      "label": "demo store homepage"
+    },
+    {
+      "url": "https://webscraper.io/test-sites/e-commerce/static/product/31",
+      "label": "demo product page"
+    }
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

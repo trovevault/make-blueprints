@@ -15,6 +15,14 @@ Run **Shopify SEO & Performance Auditor** (`trovevault/shopify-seo-performance-a
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "startUrls": [
+    {
+      "url": "https://www.deathwishcoffee.com",
+      "label": "Public Shopify storefront"
+    }
+  ],
+  "maxPagesPerStore": 5
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,14 @@ Run **Ranked MBA & EMBA Deadline Finder** (`trovevault/ranked-mba-emba-deadline-
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "regions": [
+    "Europe"
+  ],
+  "programTypes": [
+    "MBA",
+    "EMBA"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

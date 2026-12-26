@@ -15,6 +15,11 @@ Run **Email Domain Blacklist Checker** (`trovevault/email-domain-blacklist-check
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "domains": [
+    "mybrand.com",
+    "newsletter.example.com"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

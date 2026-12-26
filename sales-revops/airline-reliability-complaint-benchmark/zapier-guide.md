@@ -15,6 +15,12 @@ Run **Airline Reliability & Complaint Benchmark** (`trovevault/airline-reliabili
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "market": "united_states",
+  "airlines": [
+    "delta",
+    "united"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,12 @@ Run **Google Ads Transparency Scraper** (`trovevault/google-ads-transparency-scr
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "targets": [
+    "Nike"
+  ],
+  "country": "US",
+  "maxAds": 5
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

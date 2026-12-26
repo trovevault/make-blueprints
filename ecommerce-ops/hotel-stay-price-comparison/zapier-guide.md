@@ -15,6 +15,22 @@ Run **Hotel & Stay Price Comparison** (`trovevault/hotel-stay-price-comparison`)
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "destination": "Lisbon, Portugal",
+  "checkIn": "2026-09-12",
+  "checkOut": "2026-09-15",
+  "guests": 2,
+  "rooms": 1,
+  "accommodationTypes": [
+    "hotel",
+    "aparthotel",
+    "guesthouse",
+    "short_term_rental"
+  ],
+  "maxTotalPrice": 1000,
+  "requiredAmenities": [],
+  "preferredAmenities": [],
+  "maxResults": 1
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

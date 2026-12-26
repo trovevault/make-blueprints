@@ -15,6 +15,11 @@ Run **OLX Marketplace Listings Scraper** (`trovevault/olx-marketplace-listings-s
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "query": "iPhone 15",
+  "countries": [
+    "pt"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

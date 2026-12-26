@@ -15,6 +15,11 @@ Run **Kleinanzeigen Product Scraper** (`trovevault/kleinanzeigen-product-scraper
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "searchTerms": [
+    "fahrrad"
+  ],
+  "maxResultsPerSearch": 25
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

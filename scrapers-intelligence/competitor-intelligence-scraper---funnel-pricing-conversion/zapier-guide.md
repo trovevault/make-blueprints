@@ -15,6 +15,11 @@ Run **Competitor Intelligence Scraper – Funnel, Pricing & Conversion** (`trove
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "competitorUrls": [
+    "https://notion.so",
+    "https://airtable.com"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

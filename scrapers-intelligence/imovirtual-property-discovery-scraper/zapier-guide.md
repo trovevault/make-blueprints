@@ -15,6 +15,10 @@ Run **Imovirtual Property Discovery Scraper** (`trovevault/imovirtual-property-d
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "location": "Lisbon, Portugal",
+  "operation": "sale",
+  "propertyType": "apartment"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

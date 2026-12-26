@@ -16,7 +16,7 @@
         "headers": [
           {
             "name": "Authorization",
-            "value": "Bearer {{YOUR_APIFY_TOKEN}}"
+            "value": "Bearer YOUR_APIFY_TOKEN"
           },
           {
             "name": "Content-Type",
@@ -27,8 +27,8 @@
         "bodyType": "raw",
         "parseResponse": true,
         "contentType": "application/json",
-        "data": "{}",
-        "timeout": "120",
+        "data": "{\n  \"myCompanyName\": \"Shopify\",\n  \"myCompanyWebsite\": \"https://www.shopify.com\",\n  \"competitorName\": \"WooCommerce\",\n  \"competitorWebsite\": \"https://woocommerce.com\",\n  \"targetPersona\": \"Head of E-Commerce\",\n  \"useCase\": \"Direct-to-consumer store launch\"\n}",
+        "timeout": "300",
         "shareCookies": false
       },
       "metadata": {

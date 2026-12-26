@@ -15,6 +15,13 @@ Run **Quarterly Earnings Monitor** (`trovevault/quarterly-earnings-monitor`) ins
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "NVDA"
+  ],
+  "period": "last_4_quarters"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,14 @@ Run **US Federal Contracts Scraper** (`trovevault/federal-contracts-scraper`) in
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "startDate": "2026-01-01",
+  "endDate": "2026-01-31",
+  "keywords": [
+    "cybersecurity"
+  ],
+  "newAwardsOnly": true,
+  "maxResults": 3
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

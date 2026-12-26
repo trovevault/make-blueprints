@@ -15,6 +15,11 @@ Run **Football (Soccer) Match History: Player & Team Results** (`trovevault/socc
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "players": [
+    "Bukayo Saka"
+  ],
+  "maxItems": 10
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,12 @@ Run **Domain Ownership Checker** (`trovevault/domain-ownership-checker`) inside 
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "domains": [
+    "apify.com",
+    "cloudflare.com",
+    "example.com"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

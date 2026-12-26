@@ -15,6 +15,24 @@ Run **Freelancer Rate Calculator - Hourly, Daily & Retainer** (`trovevault/freel
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "desiredAnnualIncome": 60000,
+  "countries": [
+    "United States"
+  ],
+  "billingModels": [
+    "Hourly",
+    "Daily (8h)",
+    "Weekly",
+    "Monthly Retainer",
+    "Project Minimum (5 days)"
+  ],
+  "currency": "USD",
+  "weeklyWorkingHours": 40,
+  "billableTimePercent": 65,
+  "annualVacationDays": 20,
+  "annualOverheadCosts": 5000,
+  "desiredProfitMargin": 15
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

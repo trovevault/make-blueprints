@@ -1,6 +1,11 @@
 # TroveVault Make.com Blueprints & Zapier Guides (148 Integrations)
 
-Ready-to-import Make.com `.json` scenario blueprints + Zapier Webhook setup guides.
+Make.com starter blueprints and Zapier setup guides. Each one runs one Actor with a working example and leaves the destination to you.
+
+## Quick start (Make)
+1. Create a scenario in Make, open the **three dots** menu, and choose **Import blueprint**.
+2. In the HTTP module, replace `YOUR_APIFY_TOKEN` with your Apify API token.
+3. Edit the request content, run it once, then add your destination after the last module.
 
 ## Catalog
 

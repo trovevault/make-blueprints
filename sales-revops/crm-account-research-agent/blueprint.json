@@ -16,7 +16,7 @@
         "headers": [
           {
             "name": "Authorization",
-            "value": "Bearer {{YOUR_APIFY_TOKEN}}"
+            "value": "Bearer YOUR_APIFY_TOKEN"
           },
           {
             "name": "Content-Type",
@@ -27,8 +27,8 @@
         "bodyType": "raw",
         "parseResponse": true,
         "contentType": "application/json",
-        "data": "{}",
-        "timeout": "120",
+        "data": "{\n  \"accountList\": \"Apify | apify.com | Developer platform account. Interested in web data, automation, and AI agent workflows.\\nOpenAI | openai.com | AI platform account for developer and enterprise workflows.\"\n}",
+        "timeout": "300",
         "shareCookies": false
       },
       "metadata": {

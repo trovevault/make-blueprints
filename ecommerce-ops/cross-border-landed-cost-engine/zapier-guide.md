@@ -15,6 +15,20 @@ Run **Cross-Border Landed Cost & Marketplace Margin Engine** (`trovevault/cross-
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "sku": "SKU-DEMO-01",
+  "unitCost": 14.5,
+  "costCurrency": "USD",
+  "shippingCost": 4.2,
+  "sellingPrice": 49.99,
+  "sellingCurrency": "EUR",
+  "originCountry": "CN",
+  "destinationCountry": "DE",
+  "category": "apparel",
+  "marketplace": "amazon_fba_eu",
+  "weightKg": 0.45,
+  "returnRatePct": 8,
+  "targetMarginPct": 25
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

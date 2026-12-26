@@ -15,6 +15,11 @@ Run **MotoGP Race History: Rider Results incl. Sprints** (`trovevault/motogp-rac
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "riders": [
+    "Marc Marquez"
+  ],
+  "maxItems": 10
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

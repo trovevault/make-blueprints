@@ -15,6 +15,14 @@ Run **Conference Events Scout** (`trovevault/conference-events-scout`) inside an
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "categories": [
+    "AI & Machine Learning"
+  ],
+  "region": "Worldwide",
+  "maxResults": 5,
+  "companyDescription": "A B2B SaaS company selling web data, scraping automation, and AI data workflows to developers, agencies, and e-commerce teams.",
+  "aiProvider": "none"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

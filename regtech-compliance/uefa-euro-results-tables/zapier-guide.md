@@ -15,6 +15,8 @@ Run **UEFA Euro Results & Tables** (`trovevault/uefa-euro-results-tables`) insid
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "season": "2024"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,13 @@ Run **EU Withdrawal Button Compliance Auditor** (`trovevault/eu-withdrawal-butto
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "startUrls": [
+    {
+      "url": "https://example.com/",
+      "label": "Example website"
+    }
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

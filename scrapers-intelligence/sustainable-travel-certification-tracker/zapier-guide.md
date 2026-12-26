@@ -15,6 +15,15 @@ Run **Sustainable Travel Certification Tracker** (`trovevault/sustainable-travel
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "locations": [
+    "Portugal"
+  ],
+  "certifications": [
+    "green_key",
+    "travelife"
+  ],
+  "maxResults": 5
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

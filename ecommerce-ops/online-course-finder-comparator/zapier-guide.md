@@ -15,6 +15,17 @@ Run **Online Course Finder & Comparator** (`trovevault/online-course-finder-comp
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "topic": "AI agents",
+  "learnerGoal": "Learn to build practical AI agent workflows for business automation",
+  "platforms": [
+    "coursera",
+    "skillshare"
+  ],
+  "mustHaveCriteria": [
+    "hands-on projects"
+  ],
+  "maxCoursesPerPlatform": 5
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

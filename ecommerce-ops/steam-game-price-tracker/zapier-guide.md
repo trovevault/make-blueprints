@@ -15,6 +15,12 @@ Run **Steam Game Price Tracker** (`trovevault/steam-game-price-tracker`) inside 
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "games": [
+    "Cyberpunk 2077",
+    "730",
+    "Elden Ring"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

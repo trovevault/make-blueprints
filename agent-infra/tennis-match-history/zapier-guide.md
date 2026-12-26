@@ -15,6 +15,11 @@ Run **Tennis Match History: ATP & WTA Player Results** (`trovevault/tennis-match
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "players": [
+    "Jannik Sinner"
+  ],
+  "maxItems": 10
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

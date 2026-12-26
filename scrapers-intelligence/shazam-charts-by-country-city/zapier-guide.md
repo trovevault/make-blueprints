@@ -15,6 +15,13 @@ Run **Shazam Charts Scraper by Country, City & Genre** (`trovevault/shazam-chart
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "markets": [
+    "Portugal"
+  ],
+  "cities": [
+    "Lisbon"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

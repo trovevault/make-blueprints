@@ -15,6 +15,12 @@ Run **GitHub Emerging Repositories Radar** (`trovevault/github-emerging-reposito
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "query": "browser automation",
+  "language": "JavaScript",
+  "businessGoal": "integrate",
+  "timeWindow": "weekly",
+  "maxResults": 10
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

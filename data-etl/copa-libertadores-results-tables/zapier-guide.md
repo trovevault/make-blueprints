@@ -15,6 +15,8 @@ Run **Copa Libertadores Results & Tables** (`trovevault/copa-libertadores-result
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "season": "2026"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

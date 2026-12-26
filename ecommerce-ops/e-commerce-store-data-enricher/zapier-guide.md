@@ -15,6 +15,12 @@ Run **E-commerce Store Data Enricher** (`trovevault/e-commerce-store-data-enrich
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "domains": [
+    "chubbiesshorts.com",
+    "tentree.com",
+    "ruggable.com"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,9 @@ Run **Ryanair Fare Finder** (`trovevault/ryanair-fare-finder`) inside any Zap us
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "originCity": "Lisbon, Portugal",
+  "destinationCity": "London, United Kingdom"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

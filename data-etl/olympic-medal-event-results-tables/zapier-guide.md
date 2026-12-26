@@ -15,6 +15,9 @@ Run **Olympic Medal & Event Results Tables** (`trovevault/olympic-medal-event-re
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "games": "Paris 2024",
+  "sport": ""
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

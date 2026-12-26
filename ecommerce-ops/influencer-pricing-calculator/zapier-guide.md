@@ -15,6 +15,21 @@ Run **Influencer Pricing Calculator - Rates by Platform** (`trovevault/influence
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "platforms": [
+    "instagram",
+    "youtube",
+    "tiktok",
+    "twitter",
+    "linkedin",
+    "facebook",
+    "pinterest",
+    "twitch"
+  ],
+  "followers": 100000,
+  "engagementRate": 3,
+  "niche": "lifestyle",
+  "currency": "USD"
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.

@@ -15,6 +15,10 @@ Run **Italy Football Results & Tables** (`trovevault/italy-football-results-tabl
    - `Content-Type`: `application/json`
 6. **Data (JSON Body):**
 ```json
-{}
+{
+  "leagues": [
+    "serie-a"
+  ]
+}
 ```
 7. **Downstream:** Map the returned JSON array items into Slack, HubSpot, Airtable, or Google Sheets.
