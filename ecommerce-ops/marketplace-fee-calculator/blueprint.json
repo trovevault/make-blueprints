@@ -1,0 +1,82 @@
+{
+  "name": "Calculate marketplace fees and seller profit with Apify",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {
+        "handleErrors": false,
+        "useNewZLibDeCompress": true
+      },
+      "mapper": {
+        "url": "https://api.apify.com/v2/acts/trovevault~marketplace-fee-calculator/run-sync-get-dataset-items",
+        "serializeUrl": false,
+        "method": "post",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer YOUR_APIFY_TOKEN"
+          },
+          {
+            "name": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "qs": [],
+        "bodyType": "raw",
+        "parseResponse": true,
+        "contentType": "application/json",
+        "data": "{\n  \"country\": \"US\",\n  \"marketplaces\": [\n    \"amazon\",\n    \"ebay\",\n    \"etsy\"\n  ],\n  \"fulfillmentScenario\": \"compare\",\n  \"products\": [\n    {\n      \"sku\": \"ceramic-mug-12oz\",\n      \"productName\": \"12 oz ceramic mug\",\n      \"category\": \"home_kitchen\",\n      \"salePrice\": 24.99,\n      \"productCost\": 6.25,\n      \"shippingCharged\": 4.99,\n      \"shippingCostToSeller\": 5.65,\n      \"weightOz\": 14,\n      \"lengthIn\": 5,\n      \"widthIn\": 4,\n      \"heightIn\": 4\n    }\n  ]\n}",
+        "timeout": "300",
+        "shareCookies": false
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        },
+        "restore": {
+          "expect": {
+            "method": {
+              "label": "POST"
+            },
+            "bodyType": {
+              "label": "Raw"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "builtin:BasicFeeder",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "array": "{{1.data}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "sequential": false
+    },
+    "designer": {
+      "orphans": []
+    },
+    "zone": "eu1.make.com",
+    "trovevaultActorId": "trovevault/marketplace-fee-calculator"
+  }
+}

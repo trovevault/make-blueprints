@@ -1,0 +1,82 @@
+{
+  "name": "Calculate freelance hourly, daily, and retainer rates with Apify",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {
+        "handleErrors": false,
+        "useNewZLibDeCompress": true
+      },
+      "mapper": {
+        "url": "https://api.apify.com/v2/acts/trovevault~freelancer-rate-calculator/run-sync-get-dataset-items",
+        "serializeUrl": false,
+        "method": "post",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer YOUR_APIFY_TOKEN"
+          },
+          {
+            "name": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "qs": [],
+        "bodyType": "raw",
+        "parseResponse": true,
+        "contentType": "application/json",
+        "data": "{\n  \"desiredAnnualIncome\": 60000,\n  \"countries\": [\n    \"United States\"\n  ],\n  \"billingModels\": [\n    \"Hourly\",\n    \"Daily (8h)\",\n    \"Weekly\",\n    \"Monthly Retainer\",\n    \"Project Minimum (5 days)\"\n  ],\n  \"currency\": \"USD\",\n  \"weeklyWorkingHours\": 40,\n  \"billableTimePercent\": 65,\n  \"annualVacationDays\": 20,\n  \"annualOverheadCosts\": 5000,\n  \"desiredProfitMargin\": 15\n}",
+        "timeout": "300",
+        "shareCookies": false
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        },
+        "restore": {
+          "expect": {
+            "method": {
+              "label": "POST"
+            },
+            "bodyType": {
+              "label": "Raw"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "builtin:BasicFeeder",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "array": "{{1.data}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "sequential": false
+    },
+    "designer": {
+      "orphans": []
+    },
+    "zone": "eu1.make.com",
+    "trovevaultActorId": "trovevault/freelancer-rate-calculator"
+  }
+}
